@@ -16,7 +16,7 @@ export const arrow = `<span class="arrow" aria-hidden="true">→</span>`;
    language search engines index. */
 export const t = (bg, en) => `<span data-l="bg">${bg}</span><span data-l="en" lang="en">${en}</span>`;
 export const tb = (bg, en, tag = "div", attrs = "") =>
-  `<${tag} data-l="bg"${attrs}>${bg}</${tag}><${tag} data-l="en" lang="en"${attrs}>${en}</${tag}>`;
+  `<${tag} data-l="bg"${attrs}>${bg}</${tag}><${tag} data-l="en" lang="en"${attrs.replace(/ id="([^"]+)"/, ' id="$1-en"')}>${en}</${tag}>`;
 
 export const icon = (paths) =>
   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;

@@ -18,7 +18,7 @@ Author: Ves Y., MSP Compass · 3 November 2026 · Version 1.0
 
 - **We reviewed 6 consulting frameworks and 1 public EU tool.** All combine strategy and operations, but their benchmarks are built on large companies.
 
-- **We propose an approach with 8 dimensions and 4 levels**, with 30 observable criteria and a free self-assessment that runs entirely in your browser.
+- **We propose a framework with 4 areas and 4 levels** (processes, data, tools, governance; 16 questions scored 1–4) and a free self-assessment that runs entirely in your browser.
 
 - **Five hypotheses** are set out for testing. There are no survey results yet.
 
@@ -74,7 +74,7 @@ We reviewed six digital maturity frameworks published by consulting firms, plus 
 | Digital Acceleration Index (DAI) BCG; as described by IMDA (Singapore), 2019 [12] | 6 building blocks: business strategy driven by digital; digitising the core; new digital growth; changing ways of working; data and technology; integrating ecosystems | 4 stages: Digital Starter, Digital Literate, Digital Performer, Digital Leader | Not stated in the source | Over 2,000 companies in the first DAI in Singapore, 2019 | The methodology is not public. BCG's own page could not be opened, so we rely on the description by IMDA, BCG's partner in developing it. |
 | Achieving Digital Maturity MIT Sloan Management Review and Deloitte, 2017 [13] | No formal dimensions; describes five practices of more mature companies | Self-rating 1–10 against an "ideal" organisation: early (1–3), developing (4–6), maturing (7–10) | One maturity question plus thematic questions | Over 3,500 managers from 117 countries and 29 industries, autumn 2016; 15 interviews | A subjective overall rating. Good for starting a conversation, not for diagnosing processes. |
 | Digital Maturity Index (DMI) Deloitte Germany and the University of Duisburg-Essen; 2025 edition (first survey 2019) [14] | 4 indices: strategic (Digital Business, Dynamic Capability) and operational (Digital Activity, Digital Capability) | 6 archetypes: Laggards, Followers, Operators, Innovators, Potentials, Champions | More than 90 parameters | 593 company leaders (386 from Germany) in manufacturing-heavy sectors | Built for large manufacturers; 90 parameters are a lot for a 60-person firm. The 2023 edition was not accessible, so we cite the 2025 edition. |
-| Digital Readiness Assessment (DRA) KPMG Switzerland, 2016 [15] | Areas: development and purchasing, production, marketing, sales. Two perspectives: management (transformation intensity) and pervasiveness (operational effectiveness) | 4 levels: reactive participant, digital operator, ambitious transformer, smart digitalist | Not published | Questionnaire with percentile results, weighted by industry | A short 2016 description; the full criteria are not public. The idea of two perspectives is useful and we borrow it. |
+| Digital Readiness Assessment (DRA) KPMG Switzerland, 2016 [15] | Areas: development and purchasing, production, marketing, sales. Two perspectives: management (transformation intensity) and pervasiveness (operational effectiveness) | 4 levels: reactive participant, digital operator, ambitious transformer, smart digitalist | Not published | Questionnaire with percentile results, weighted by industry | A short 2016 description; the full criteria are not public. |
 | Digital Maturity Assessment (DMA) Bain & Company, page undated [16] | 5 dimensions: digital strategy; industry-specific use cases; tech and data foundations; operating model and talent; results delivery | Not published | Not published | Database of nearly 1,200 companies | A commercial product; the comparison is with much larger companies. |
 | EY Assess EY, page undated [17] | Domains: transformation, finance, cybersecurity, technology, supply chain, risk | Configurable questionnaires | Not published | EY's own benchmarking data | An assessment platform, not a public framework; no public list of criteria. |
 | Public tool |  |  |  |  |  |
@@ -88,13 +88,13 @@ We reviewed six digital maturity frameworks published by consulting firms, plus 
 
 - Scales have 3 to 6 levels and describe a move from isolated initiatives to company-wide change. [12, 13, 14, 15]
 
-- KPMG separates two perspectives: how deliberately digitalisation is managed and how widely it is used. [15] We borrow this idea.
+- KPMG separates two perspectives: how deliberately digitalisation is managed and how widely it is used. [15]
 
 - Consulting benchmarks are built mainly on large companies. For a 60-person firm, a comparison with "leaders" is less useful than a profile against its own targets.
 
-## 4. An eight-dimension assessment approach
+## 4. The assessment framework: four areas, four levels
 
-**MSP Compass's own approach.** It is built from the frameworks reviewed and adapted to firms with 30–150 employees. It has not yet been tested with a survey.
+**MSP Compass's own framework.** It is built from the frameworks reviewed and adapted to firms with 30–150 employees. The questionnaire is a draft: it has not yet been tested with a survey, and it will be reviewed by 2–3 SME owners before it is used in one.
 
 ### Four principles
 
@@ -103,58 +103,59 @@ We reviewed six digital maturity frameworks published by consulting firms, plus 
 The assessment answers a specific question: for example, which investment to make first, or what the next large customer will ask for. Without such a question, nobody owns the result.
 
 -
-#### Report a profile, not one number
-An average hides the bottleneck. Show the level for each dimension and its weakest criterion.
+#### Report a profile, not just a number
+The overall level is an average and can hide a bottleneck. Also show the average score for each area and the weakest questions.
 
 -
 #### Targets follow strategy
-Not every dimension needs to reach level 4. For most dimensions, level 3 is the realistic target; a higher level makes sense where it is a source of advantage.
+Not every area needs to reach level 4. In our judgement, level 3 is the realistic target for most firms; a higher level makes sense where it is a source of advantage.
 
 -
-#### End with a roadmap
-The assessment ends with a 90-day plan and a 12-month roadmap with owners, not with a heat map.
-
-### Eight dimensions
-
-| Dimension | Key question | National data for Bulgaria |
-| --- | --- | --- |
-| 1. Strategy and leadership | Are digital projects tied to specific business decisions and to the requirements of key customers? | No direct national indicator. |
-| 2. Customers and markets | Do we see our customers, quotes and channels in one place? | CRM: 16.8% vs 43.8% in the EU; e-commerce: 19.0% vs 31.7% (50–249 employees, 2025). [5, 4] |
-| 3. Order-to-cash and supply chain | Does an export order move from enquiry to payment without re-keying? | ERP: 41.9% vs 69.9% in the EU (50–249 employees, 2025). [5] |
-| 4. Production and operations | Do we know within the shift what was produced, scrapped and stopped? | No current national indicator for production data. |
-| 5. Data and technology foundation | Is there one source of truth for items, customers and prices? | Cloud services: 30.1% vs 66.8%; data analytics: 33.7% vs 52.0%; artificial intelligence: 13.3% vs 30.4% (50–249 employees, 2025). [3, 6, 2] |
-| 6. People and organisation | Does every core process have an owner, and is there time for the change? | Employ ICT specialists: 31.5% vs 43.0% (50–249 employees, 2024). In a 2025 survey by the Bulgarian Industrial Association, 40% of firms named a lack of digital skills as the main obstacle. [7, 9] |
-| 7. Risk, security and compliance | Can we show a customer or auditor evidence of our security measures? | At least 5 of 11 cybersecurity measures: 31.3% vs 56.9% in the EU, the lowest share in the EU (all enterprises with 10+ employees, 2024). [9] |
-| 8. Value and investment | Do we know what each digital investment delivers? | According to the European Commission, support measures have not yet led to large-scale change, and investment in intangible assets is lower. [9] |
+#### End with priorities and a plan
+The assessment ends with the choice of the weakest area, a 90-day plan and a 12-month roadmap with owners, not with a coloured map.
 
 ### Four levels
 
-Each of the 30 criteria has a description for every level that can be checked on site. The full list is in the appendix and in the self-assessment (in Bulgarian).
+A firm is placed on one of four levels by the average of its answers.
 
-| Level | Name | What it looks like |
+| Level | Name | What it looks like | Average score |
+| --- | --- | --- | --- |
+| 1 | Initial | Manual processes, scattered data. | below 1.75 |
+| 2 | Basic | Basic tools; data is moved by hand. | 1.75 to 2.5 |
+| 3 | Integrated | Processes run in a shared environment; data is shared. | 2.5 to 3.25 |
+| 4 | Data-driven | Data supports decisions and automation. | above 3.25 |
+
+### Four areas
+
+Four areas are scored: processes, data, tools and governance. Each has four questions, and each question is answered with a score from 1 to 4. For every question there is a description of what each score looks like, so that it can be checked on site. The full list is in the appendix and in the self-assessment.
+
+| Area | Questions | National data for Bulgaria |
 | --- | --- | --- |
-| 1 | Manual and ad hoc | Work depends on people, paper and separate files. Results are hard to repeat. |
-| 2 | Digitised in islands | Systems exist, but in separate units. Data is moved between them by hand. |
-| 3 | Integrated across functions | The process runs through connected systems without re-keying. Responsibilities are clear. |
-| 4 | Data-driven and continuously improved | Decisions are made on data from the systems, and the process is measured and improved regularly. |
+| 1. Processes How work gets done from enquiry to payment and on the shop floor. | From enquiry to payment Production: planning and reporting Purchasing, inventory and shipments Quality, traceability and complaints | ERP: 41.9% vs 69.9% in the EU (50–249 employees, 2025). There is no current national indicator for shop-floor digitalisation. [5] |
+| 2. Data How data is created, maintained, shared and used. | Master data (items, customers, suppliers) Connectivity and data exchange Reports and indicators Analysis and forecasting | Data analytics: 33.7% vs 52.0%; artificial intelligence: 13.3% vs 30.4% (50–249 employees, 2025). [6, 2] |
+| 3. Tools Which systems are used, how well they are connected and how well they are protected. | Enterprise resource planning (ERP) Customers and quotes (CRM) Cloud and infrastructure Cybersecurity: technical measures | CRM: 16.8% vs 43.8%; BI: 12.3% vs 34.3%; cloud services: 30.1% vs 66.8% (50–249 employees, 2025). At least 5 of 11 cybersecurity measures: 31.3% vs 56.9% (all enterprises with 10+ employees, 2024). [5, 3, 9] |
+| 4. Governance Goals, ownership, skills, security and investment. | Goals and roadmap Ownership and skills Security, compliance and customer requirements Investment and benefits | ICT specialists: 31.5% vs 43.0% (50–249 employees, 2024). In a 2025 survey by the Bulgarian Industrial Association, 40% of firms named a lack of digital skills as the main obstacle. According to the European Commission, support measures have not yet led to large-scale change. [7, 9] |
 
-### Two perspectives
+### How the score is calculated
 
-Each dimension also gets two questions: how deliberately it is managed and how widely it is used. A firm can have a well-managed project used in only one department, or the reverse. The two scores show where the problem lies.
+- Each of the 16 questions is answered with a score from 1 to 4.
 
-| Level | Management: How deliberately is the dimension managed? | Pervasiveness: How widely is it used day to day? |
-| --- | --- | --- |
-| 1 | Nobody is responsible for it. | Only individual people. |
-| 2 | There is an owner, but no targets or budget. | One department or one site. |
-| 3 | There is an owner, targets and budget; progress is reviewed regularly. | Most of the departments concerned. |
-| 4 | Managed with indicators and adjusted at least quarterly. | Everywhere, including with customers and suppliers. |
+- The area score is the average of its four answers.
+
+- The overall score is the average of all 16 answers.
+
+- The level follows the thresholds in the table above, for the overall score and for each area. A score of exactly 1.75 or 2.5 falls in the higher level; exactly 3.25 is level 3.
+
+- The priority is the area with the lowest average and, within it, the questions with the lowest scores.
+
+**Limits.** A self-assessment is subjective, and an average can hide a weak spot, which is why the results always show the weakest area and question. When a consultant carries out the assessment, every answer is backed by evidence (see the next section).
 
 ## 5. The process: 4–6 weeks
 
 - Week 1
 
 ### Decision and scope
-State the management decision the assessment will support. Define the scope (sites, product lines, markets), the sponsor in management and the target level for each dimension.
+State the management decision the assessment will support. Define the scope (sites, product lines, markets), the sponsor in management and the targets for each area.
 
 - Weeks 1–3
 
@@ -164,7 +165,7 @@ State the management decision the assessment will support. Define the scope (sit
 - Week 4
 
 ### Scoring and calibration
-Two people score each criterion independently from the evidence. Differences are resolved in a workshop with management: every score must have evidence behind it.
+Two people score each of the 16 questions independently from the evidence. Differences are resolved in a workshop with management: every score must have evidence behind it.
 
 - Weeks 5–6
 
@@ -187,7 +188,7 @@ Gaps against the targets are ranked by their effect on the management decision. 
 
 ### Self-assessment
 
-The self-assessment (in Bulgarian) uses the same 30 criteria. It shows a profile by dimension, the weakest criterion in each dimension and what the next level looks like. It is calculated entirely in your browser; nothing is sent.
+The self-assessment uses the same 16 questions. It shows your level, the score for each area, the weakest area and what the next level looks like for its weakest questions. It is calculated entirely in your browser; nothing is sent.
 
 ### Assessment through a European Digital Innovation Hub
 
@@ -210,7 +211,7 @@ Bulgaria has 12 European Digital Innovation Hubs (EDIH), funded with EUR 31.8 mi
 
 Fact: among firms with 50–249 employees, AI use in Bulgaria rose from 5.5% in 2023 to 13.3% in 2025, while in the EU it rose from 13.1% to 30.4%. [2] The European Commission recommends that Bulgaria accelerate the use of AI, cloud and data analytics among SMEs through more advisory support and skills. [9]
 
-Interpretation: AI only pays off on top of orderly master data and connected systems. For most mid-sized firms the first step towards AI is probably the "Data and technology foundation" dimension, not a new tool.
+Interpretation: AI only pays off on top of orderly master data and connected systems. For most mid-sized firms the first step towards AI is probably the "Data" area, not a new tool.
 
 ### Security and data become buyer requirements
 
@@ -229,7 +230,7 @@ Hypothesis 1
 
 **What we know.** Eurostat data puts the first part in doubt: only 41.9% of Bulgarian firms with 50–249 employees report using an ERP (2025). The hypothesis may hold for exporters but not for the average firm. [5]
 
-**How we will test it.** A systems inventory and a walk-through of one export order: the number of manual hand-offs and of files outside the ERP.
+**How we will test it.** The Data area (master data, connectivity) compared with Tools (ERP); a systems inventory and a walk-through of one export order: the number of manual hand-offs and of files outside the ERP.
 
 -
 Hypothesis 2
@@ -238,7 +239,7 @@ Hypothesis 2
 
 **What we know.** In a 2025 survey of 847 firms by the Bulgarian Industrial Association, 40% named a lack of digital skills as the main obstacle, and 33% named financial constraints. [9]
 
-**How we will test it.** Scores on the people and ownership criteria compared with the technology criteria; a check whether every project has an owner with time set aside.
+**How we will test it.** The Governance area (ownership and skills question) compared with the Tools area; a check whether every project has an owner with time set aside.
 
 -
 Hypothesis 3
@@ -247,7 +248,7 @@ Hypothesis 3
 
 **What we know.** There is no current national data on shop-floor digitalisation, so this is a gap in the evidence, not a finding.
 
-**How we will test it.** Comparing the scores for "Production and operations" with those for "Customers" and "Order-to-cash" within the same firm.
+**How we will test it.** Comparing, within the same firm, the question "Production: planning and reporting" with "From enquiry to payment" (Processes) and with "Reports and indicators" (Data).
 
 -
 Hypothesis 4
@@ -256,7 +257,7 @@ Hypothesis 4
 
 **What we know.** In 2024, 31.3% of Bulgarian enterprises applied at least 5 of 11 security measures, against 56.9% in the EU. In a spring 2025 pulse survey by the Bulgarian Industrial Association, only 9.4% of firms considered themselves fully ready for NIS2. [9]
 
-**How we will test it.** Comparing the measures in place with the security questionnaires received from customers in the last 12 months.
+**How we will test it.** The questions "Cybersecurity: technical measures" and "Security, compliance and customer requirements", compared with the security questionnaires received from customers in the last 12 months.
 
 -
 Hypothesis 5
@@ -265,237 +266,131 @@ Hypothesis 5
 
 **What we know.** The European Commission notes that support measures have not yet led to large-scale change in SME digital maturity. [9]
 
-**How we will test it.** A review of funded projects: do they include a process change, an owner and a measurable benefit, or only the purchase of software and hardware?
+**How we will test it.** The question "Investment and benefits" and a review of funded projects: do they include a process change, an owner and a measurable benefit, or only the purchase of software and hardware?
 
-## Appendix: 30 criteria with level definitions
+## Appendix: 16 questions with a description for each score
 
-Open a dimension to see its criteria. When printing, all of them open automatically.
+Open an area to see its questions. When printing, all of them open automatically.
 
-#### 1. Strategy and leadership 4 criteria
+#### 1. Processes 4 questions
 
-**S1 · Digital goals tied to a business decision**
+**P1 · From enquiry to payment**
 
-- 1No written digitalisation goals; projects start on individual initiative.
-- 2A list of projects by department, not linked to business goals.
-- 33–5 digital goals are derived from the business strategy, each with an owner and a deadline.
-- 4Goals are reviewed at least quarterly against measured results and adjusted.
+- 1Orders and export documents (invoices, CMRs) are keyed in and prepared by hand, often more than once.
+- 2The order is entered once in a system, but confirmations and export documents are made by hand.
+- 3The order runs from intake to invoice in one system without re-keying, and documents are generated by the system.
+- 4Time and errors from order to payment are measured and deliberately reduced; documents are exchanged electronically with customers, forwarders and banks.
 
-**S2 · Leadership involvement**
+**P2 · Production: planning and reporting**
 
-- 1Digitalisation is "IT's job" or an outside firm's.
-- 2The owner approves purchases but does not follow up on delivery.
-- 3A member of management owns the digital roadmap and reports on it regularly.
-- 4Management decides on data from the systems, not on one-off Excel reports.
+- 1The plan is on a whiteboard or in the shift supervisor's head; output is recorded on paper at the end of the shift.
+- 2The plan is in Excel; production data is entered by hand after the shift.
+- 3The plan is made in a system linked to orders and stock; quantity, scrap and downtime are recorded at the workstation as they happen.
+- 4The plan recalculates on change; machine data flows in automatically and is used to analyse effectiveness.
 
-**S3 · Roadmap and priorities**
+**P3 · Purchasing, inventory and shipments**
 
-- 1No plan; purchases react to a problem or an offer.
-- 2A plan for the next purchase, but no sequence of steps.
-- 3A 12-month roadmap with priorities, dependencies and budget.
-- 4The roadmap is updated at least yearly against results and market changes.
+- 1Supplier orders are placed from experience; shipment status comes from a phone call.
+- 2Stock is kept in a system, but planning is done in Excel; shipment status is checked on each forwarder's portal.
+- 3Material needs are calculated by the system; shipment status is visible in our own system and shared with the customer.
+- 4Stock and supplier lead times are optimised with data; delays are predicted and the customer is notified automatically.
 
-**S4 · Key customer requirements**
+**P4 · Quality, traceability and complaints**
 
-- 1We do not know what digital requirements our foreign customers have.
-- 2We react when a customer sets a requirement.
-- 3Key customers' requirements (formats, portals, security) are documented and built into the plan.
-- 4We anticipate requirements and use them as an advantage in negotiations.
+- 1Quality is checked visually; records and complaints are on paper or in emails.
+- 2Inspection results and complaints are in spreadsheets, not linked to the batch.
+- 3Every batch is traced in the system from raw material to customer; complaints are logged in a system linked to the order.
+- 4Quality data and the causes of complaints are analysed regularly and lead to product or process changes.
 
-#### 2. Customers and markets 4 criteria
+#### 2. Data 4 questions
 
-**C1 · Customer data**
-
-- 1Contacts and history live in emails and salespeople's personal notes.
-- 2There is a CRM or shared spreadsheet, but it is filled in patchily.
-- 3All salespeople work in one CRM linked to quotes and orders.
-- 4CRM data is used to forecast sales and prioritise customers.
-
-**C2 · Quotes and pricing**
-
-- 1Every quote is built by hand in Word or Excel.
-- 2Templates exist, but prices and stock are checked by hand.
-- 3Quotes are generated by a system with current prices, stock and lead times.
-- 4The margin per quote is visible upfront, and win/loss is analysed.
-
-**C3 · Digital channels to foreign customers**
-
-- 1Communication is by email and phone only.
-- 2There is a website and catalogue, but no electronic ordering.
-- 3Key customers order or track orders electronically (portal, EDI or B2B shop).
-- 4Digital channels carry a measurable share of sales and are developed using customer behaviour data.
-
-**C4 · Complaints and feedback**
-
-- 1Complaints are kept on paper or in emails.
-- 2Complaints are logged in a spreadsheet, with no root-cause analysis.
-- 3Complaints are logged in a system linked to the order and batch.
-- 4Root causes are analysed regularly and lead to product or process changes.
-
-#### 3. Order-to-cash and supply chain 4 criteria
-
-**O1 · Order processing**
-
-- 1Orders are keyed in by hand from email or PDF, often more than once.
-- 2The order is entered once in the ERP, but confirmations and documents are made by hand.
-- 3The order runs from intake to invoice in one system without re-keying.
-- 4Time and errors in the order-to-cash cycle are measured and deliberately reduced.
-
-**O2 · Export documents and invoicing**
-
-- 1Invoices, CMRs and accompanying documents are prepared by hand in Excel or Word.
-- 2Invoices come from the system, but export documents are made separately.
-- 3Invoices and export documents are generated by one system and sent electronically.
-- 4Documents are exchanged electronically with customers, forwarders and banks, with automatic checks.
-
-**O3 · Purchasing and inventory**
-
-- 1Supplier orders are placed from experience and stock checked by eye.
-- 2Stock is kept in a system, but planning is done in Excel.
-- 3Material needs are calculated by the system from orders and the production plan.
-- 4Stock and supplier lead times are optimised with data and scenarios.
-
-**O4 · Shipment tracking**
-
-- 1Shipment status comes from a phone call to the forwarder.
-- 2Status is checked separately on each forwarder's portal.
-- 3Shipment status is visible in our own system and shared with the customer.
-- 4Delays are predicted and the customer is notified automatically.
-
-#### 4. Production and operations 4 criteria
-
-**P1 · Production planning**
-
-- 1The plan is on a whiteboard or in the shift supervisor's head.
-- 2The plan is in Excel and updated by hand.
-- 3The plan is made in a system linked to orders and stock.
-- 4The plan recalculates on change and shows the effect on customer due dates.
-
-**P2 · Production reporting**
-
-- 1Output is recorded on paper at the end of the shift.
-- 2Data is entered by hand into a spreadsheet or system after the shift.
-- 3Quantity, scrap and downtime are recorded at the workstation as they happen.
-- 4Machine data flows in automatically and is used to analyse effectiveness (for example OEE).
-
-**P3 · Quality and batch traceability**
-
-- 1Quality is checked visually; records are on paper.
-- 2Inspection results are in spreadsheets, not linked to the batch.
-- 3Every batch can be traced in the system from raw material to customer.
-- 4Quality data is analysed statistically to prevent defects.
-
-**P4 · Equipment maintenance**
-
-- 1We repair things when they break.
-- 2There is a preventive maintenance schedule in a spreadsheet.
-- 3Maintenance is planned and logged in a system with history per machine.
-- 4Maintenance is planned from machine condition data.
-
-#### 5. Data and technology foundation 4 criteria
-
-**D1 · Master data**
+**D1 · Master data (items, customers, suppliers)**
 
 - 1Items, customers and suppliers are repeated across files with different codes.
-- 2There is a master register in the ERP, but with duplicates and incomplete fields.
+- 2There is a master register in the system, but with duplicates and incomplete fields.
 - 3There is one source of master data and rules for who creates and maintains it.
-- 4Master data quality is measured and has an owner with time set aside for it.
+- 4Master data quality is measured, and the owner has time set aside for it.
 
-**D2 · System integration**
+**D2 · Connectivity and data exchange**
 
-- 1Systems are not connected; data is moved by hand.
+- 1Systems are not connected; data is moved by hand, mostly through Excel.
 - 2Data is transferred by exporting and importing files.
-- 3Core systems (ERP, CRM, warehouse, production) exchange data automatically.
+- 3Core systems (finance, sales, warehouse, production) exchange data automatically.
 - 4New applications connect in a standard way (API), with no manual steps.
 
-**D3 · Reporting and analysis**
+**D3 · Reports and indicators**
 
 - 1Reports are built by hand in Excel when needed.
 - 2Standard reports exist, but figures differ between departments.
 - 3Key indicators are visible on a shared dashboard from one data source.
-- 4Data analysis, including forecasts, is part of routine decisions.
+- 4Indicators are reviewed regularly and decisions are made on them, not on one-off reports.
 
-**D4 · Infrastructure and cloud**
+**D4 · Analysis and forecasting**
+
+- 1Data is not analysed beyond the basic reports.
+- 2Individual people analyse data in Excel for a specific question.
+- 3Data analysis (for example sales, costs, scrap) is part of routine decisions.
+- 4Forecasting and automation, including artificial intelligence, run on well-ordered data and are checked against results.
+
+#### 3. Tools 4 questions
+
+**T1 · Enterprise resource planning (ERP)**
+
+- 1Finance, stock and orders are kept in separate programs or spreadsheets.
+- 2There is an ERP or accounting program covering finance and part of the warehouse.
+- 3The ERP covers finance, orders, stock and production and is used by all departments concerned.
+- 4Use of key functions is tracked, and the reasons for working around it in Excel are removed.
+
+**T2 · Customers and quotes (CRM)**
+
+- 1Customer contacts and history live in emails and personal notes; quotes are made by hand.
+- 2There is a CRM or shared spreadsheet, but it is filled in patchily; quotes follow a template.
+- 3All salespeople work in one CRM linked to quotes and orders; prices and stock are current.
+- 4CRM data is used to forecast sales, and the margin per quote is visible upfront.
+
+**T3 · Cloud and infrastructure**
 
 - 1A server in the office, with no clear support or backups.
 - 2Some services are in the cloud, with no overall policy.
-- 3It is clear what runs in the cloud and what on-premises, with contracted support and backups.
+- 3It is clear what runs in the cloud and what on-premises; support and backups are contracted.
 - 4Infrastructure is monitored and scaled, and costs are tracked per service.
 
-#### 6. People and organisation 3 criteria
-
-**H1 · Digital skills**
-
-- 1Skills depend on individuals; there is no training.
-- 2Training happens only when a new system is introduced.
-- 3There is a skills plan by role and regular training.
-- 4Skills are assessed, and key users train their colleagues.
-
-**H2 · Ownership of processes and data**
-
-- 1Nobody owns a process end to end.
-- 2Responsibility sits with departments; problems between departments have no owner.
-- 3Every core process and every master data set has a named owner.
-- 4Owners manage their processes with indicators and initiate improvements themselves.
-
-**H3 · Capacity for change**
-
-- 1No one inside the firm can lead digital projects.
-- 2Projects are led by the software vendor.
-- 3There is an internal project lead or IT owner with time set aside.
-- 4A team leads changes consistently and measures the effect.
-
-#### 7. Risk, security and compliance 4 criteria
-
-**R1 · Basic cybersecurity measures**
+**T4 · Cybersecurity: technical measures**
 
 - 1Antivirus and passwords, nothing more.
 - 2Some measures are in place (for example backups), but not systematically.
 - 3Multi-factor authentication, regular backups, updates and staff training are in place.
 - 4Measures are tested regularly, for example with a penetration test and a restore test.
 
-**R2 · Customer and regulatory requirements**
+#### 4. Governance 4 questions
+
+**G1 · Goals and roadmap**
+
+- 1No written digitalisation goals; purchases react to a problem or an offer.
+- 2A list of projects by department, not linked to business goals.
+- 33–5 digital goals are derived from the strategy and key customers' requirements; there is a 12-month roadmap with owners and deadlines.
+- 4Goals and roadmap are reviewed at least quarterly against measured results and adjusted.
+
+**G2 · Ownership and skills**
+
+- 1Nobody owns a process or data end to end; digitalisation is "IT's job".
+- 2Responsibility sits with departments; problems between departments have no owner.
+- 3Every core process and master data set has an owner; there is an internal lead for digital projects with time set aside.
+- 4There is a skills plan by role; owners manage their processes with indicators and initiate improvements themselves.
+
+**G3 · Security, compliance and customer requirements**
 
 - 1We do not know whether NIS2 or our customers' requirements apply to us.
 - 2We answer security questionnaires when they arrive, without evidence.
-- 3We have documented policies and evidence we can show a customer or auditor.
-- 4Security is part of risk management and is reported to management.
+- 3We have documented policies, a recovery plan and evidence we can show a customer or auditor.
+- 4Security is part of risk management, reported to management, and improved after every incident or test.
 
-**R3 · Business continuity**
+**G4 · Investment and benefits**
 
-- 1There is no plan for what to do if systems stop.
-- 2We know which systems are critical, but the plan is untested.
-- 3A recovery plan with time and data-loss targets, tested at least yearly.
-- 4The plan is improved after every incident or test.
-
-**R4 · Access and personal data**
-
-- 1Access is shared; accounts of people who have left stay active.
-- 2Access is granted on request, with no periodic review.
-- 3Rights are role-based and reviewed periodically; personal data processing is documented.
-- 4Access is monitored and unusual activity is detected automatically.
-
-#### 8. Value and investment 3 criteria
-
-**V1 · Business case**
-
-- 1Purchases are made without assessing the benefit.
-- 2The cost is assessed, but not the expected benefit.
-- 3Every project has an expected benefit in money or time and an indicator to check it.
-- 4Benefits are measured after go-live and shape the next decisions.
-
-**V2 · Budget and funding**
-
-- 1No budget; we spend as needed.
-- 2There is an annual IT budget, mostly for maintenance.
-- 3There is a development budget tied to the roadmap, including a check for funding programmes.
-- 4Investments are managed as a portfolio with priorities and periodic review.
-
-**V3 · Use of what has been implemented**
-
-- 1Implemented systems are partly used or bypassed with Excel.
-- 2We know which modules are unused, but nothing changes.
-- 3Use of key functions is tracked and the reasons for workarounds are removed.
-- 4Benefits are reported regularly and unused licences are cancelled.
+- 1Purchases are made without assessing the benefit and without a budget.
+- 2The cost is assessed, but not the expected benefit; the IT budget is for maintenance.
+- 3Every project has an expected benefit and an indicator; there is a development budget and a check for funding programmes.
+- 4Benefits are measured after go-live and shape the next decisions; what is not used is discontinued.
 
 ## Methodological notes and limits
 

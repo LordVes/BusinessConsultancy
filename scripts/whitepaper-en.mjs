@@ -89,7 +89,7 @@ export const FRAMEWORKS_EN = [
     scale: "4 levels: reactive participant, digital operator, ambitious transformer, smart digitalist",
     criteria: "Not published",
     evidence: "Questionnaire with percentile results, weighted by industry",
-    limits: "A short 2016 description; the full criteria are not public. The idea of two perspectives is useful and we borrow it.",
+    limits: "A short 2016 description; the full criteria are not public.",
     src: [15],
   },
   {
@@ -126,275 +126,138 @@ export const PUBLIC_TOOL_EN = {
 };
 
 export const LEVELS_EN = [
-  { n: 1, name: "Manual and ad hoc", text: "Work depends on people, paper and separate files. Results are hard to repeat." },
-  { n: 2, name: "Digitised in islands", text: "Systems exist, but in separate units. Data is moved between them by hand." },
-  { n: 3, name: "Integrated across functions", text: "The process runs through connected systems without re-keying. Responsibilities are clear." },
-  { n: 4, name: "Data-driven and continuously improved", text: "Decisions are made on data from the systems, and the process is measured and improved regularly." },
+  { n: 1, name: "Initial", text: "Manual processes, scattered data.", range: "below 1.75" },
+  { n: 2, name: "Basic", text: "Basic tools; data is moved by hand.", range: "1.75 to 2.5" },
+  { n: 3, name: "Integrated", text: "Processes run in a shared environment; data is shared.", range: "2.5 to 3.25" },
+  { n: 4, name: "Data-driven", text: "Data supports decisions and automation.", range: "above 3.25" },
 ];
 
-export const LENSES_EN = {
-  manage: {
-    name: "Management",
-    q: "How deliberately is the dimension managed?",
-    levels: [
-      "Nobody is responsible for it.",
-      "There is an owner, but no targets or budget.",
-      "There is an owner, targets and budget; progress is reviewed regularly.",
-      "Managed with indicators and adjusted at least quarterly.",
-    ],
-  },
-  use: {
-    name: "Pervasiveness",
-    q: "How widely is it used day to day?",
-    levels: [
-      "Only individual people.",
-      "One department or one site.",
-      "Most of the departments concerned.",
-      "Everywhere, including with customers and suppliers.",
-    ],
-  },
-};
-
-export const DIMENSIONS_EN = [
+export const AREAS_EN = [
   {
-    id: "strategy", name: "Strategy and leadership",
-    question: "Are digital projects tied to specific business decisions and to the requirements of key customers?",
-    data: "No direct national indicator.",
-    criteria: [
-      { id: "s1", name: "Digital goals tied to a business decision", levels: [
-        "No written digitalisation goals; projects start on individual initiative.",
-        "A list of projects by department, not linked to business goals.",
-        "3–5 digital goals are derived from the business strategy, each with an owner and a deadline.",
-        "Goals are reviewed at least quarterly against measured results and adjusted.",
-      ] },
-      { id: "s2", name: "Leadership involvement", levels: [
-        "Digitalisation is \"IT's job\" or an outside firm's.",
-        "The owner approves purchases but does not follow up on delivery.",
-        "A member of management owns the digital roadmap and reports on it regularly.",
-        "Management decides on data from the systems, not on one-off Excel reports.",
-      ] },
-      { id: "s3", name: "Roadmap and priorities", levels: [
-        "No plan; purchases react to a problem or an offer.",
-        "A plan for the next purchase, but no sequence of steps.",
-        "A 12-month roadmap with priorities, dependencies and budget.",
-        "The roadmap is updated at least yearly against results and market changes.",
-      ] },
-      { id: "s4", name: "Key customer requirements", levels: [
-        "We do not know what digital requirements our foreign customers have.",
-        "We react when a customer sets a requirement.",
-        "Key customers' requirements (formats, portals, security) are documented and built into the plan.",
-        "We anticipate requirements and use them as an advantage in negotiations.",
-      ] },
-    ],
-  },
-  {
-    id: "customers", name: "Customers and markets",
-    question: "Do we see our customers, quotes and channels in one place?",
-    data: "CRM: 16.8% vs 43.8% in the EU; e-commerce: 19.0% vs 31.7% (50–249 employees, 2025).",
-    src: [5, 4],
-    criteria: [
-      { id: "c1", name: "Customer data", levels: [
-        "Contacts and history live in emails and salespeople's personal notes.",
-        "There is a CRM or shared spreadsheet, but it is filled in patchily.",
-        "All salespeople work in one CRM linked to quotes and orders.",
-        "CRM data is used to forecast sales and prioritise customers.",
-      ] },
-      { id: "c2", name: "Quotes and pricing", levels: [
-        "Every quote is built by hand in Word or Excel.",
-        "Templates exist, but prices and stock are checked by hand.",
-        "Quotes are generated by a system with current prices, stock and lead times.",
-        "The margin per quote is visible upfront, and win/loss is analysed.",
-      ] },
-      { id: "c3", name: "Digital channels to foreign customers", levels: [
-        "Communication is by email and phone only.",
-        "There is a website and catalogue, but no electronic ordering.",
-        "Key customers order or track orders electronically (portal, EDI or B2B shop).",
-        "Digital channels carry a measurable share of sales and are developed using customer behaviour data.",
-      ] },
-      { id: "c4", name: "Complaints and feedback", levels: [
-        "Complaints are kept on paper or in emails.",
-        "Complaints are logged in a spreadsheet, with no root-cause analysis.",
-        "Complaints are logged in a system linked to the order and batch.",
-        "Root causes are analysed regularly and lead to product or process changes.",
-      ] },
-    ],
-  },
-  {
-    id: "o2c", name: "Order-to-cash and supply chain",
-    question: "Does an export order move from enquiry to payment without re-keying?",
-    data: "ERP: 41.9% vs 69.9% in the EU (50–249 employees, 2025).",
+    id: "processes", name: "Processes",
+    text: "How work gets done from enquiry to payment and on the shop floor.",
+    data: "ERP: 41.9% vs 69.9% in the EU (50–249 employees, 2025). There is no current national indicator for shop-floor digitalisation.",
     src: [5],
-    criteria: [
-      { id: "o1", name: "Order processing", levels: [
-        "Orders are keyed in by hand from email or PDF, often more than once.",
-        "The order is entered once in the ERP, but confirmations and documents are made by hand.",
-        "The order runs from intake to invoice in one system without re-keying.",
-        "Time and errors in the order-to-cash cycle are measured and deliberately reduced.",
+    questions: [
+      { id: "p1", name: "From enquiry to payment", levels: [
+        "Orders and export documents (invoices, CMRs) are keyed in and prepared by hand, often more than once.",
+        "The order is entered once in a system, but confirmations and export documents are made by hand.",
+        "The order runs from intake to invoice in one system without re-keying, and documents are generated by the system.",
+        "Time and errors from order to payment are measured and deliberately reduced; documents are exchanged electronically with customers, forwarders and banks.",
       ] },
-      { id: "o2", name: "Export documents and invoicing", levels: [
-        "Invoices, CMRs and accompanying documents are prepared by hand in Excel or Word.",
-        "Invoices come from the system, but export documents are made separately.",
-        "Invoices and export documents are generated by one system and sent electronically.",
-        "Documents are exchanged electronically with customers, forwarders and banks, with automatic checks.",
+      { id: "p2", name: "Production: planning and reporting", levels: [
+        "The plan is on a whiteboard or in the shift supervisor's head; output is recorded on paper at the end of the shift.",
+        "The plan is in Excel; production data is entered by hand after the shift.",
+        "The plan is made in a system linked to orders and stock; quantity, scrap and downtime are recorded at the workstation as they happen.",
+        "The plan recalculates on change; machine data flows in automatically and is used to analyse effectiveness.",
       ] },
-      { id: "o3", name: "Purchasing and inventory", levels: [
-        "Supplier orders are placed from experience and stock checked by eye.",
-        "Stock is kept in a system, but planning is done in Excel.",
-        "Material needs are calculated by the system from orders and the production plan.",
-        "Stock and supplier lead times are optimised with data and scenarios.",
+      { id: "p3", name: "Purchasing, inventory and shipments", levels: [
+        "Supplier orders are placed from experience; shipment status comes from a phone call.",
+        "Stock is kept in a system, but planning is done in Excel; shipment status is checked on each forwarder's portal.",
+        "Material needs are calculated by the system; shipment status is visible in our own system and shared with the customer.",
+        "Stock and supplier lead times are optimised with data; delays are predicted and the customer is notified automatically.",
       ] },
-      { id: "o4", name: "Shipment tracking", levels: [
-        "Shipment status comes from a phone call to the forwarder.",
-        "Status is checked separately on each forwarder's portal.",
-        "Shipment status is visible in our own system and shared with the customer.",
-        "Delays are predicted and the customer is notified automatically.",
-      ] },
-    ],
-  },
-  {
-    id: "ops", name: "Production and operations",
-    question: "Do we know within the shift what was produced, scrapped and stopped?",
-    data: "No current national indicator for production data.",
-    criteria: [
-      { id: "p1", name: "Production planning", levels: [
-        "The plan is on a whiteboard or in the shift supervisor's head.",
-        "The plan is in Excel and updated by hand.",
-        "The plan is made in a system linked to orders and stock.",
-        "The plan recalculates on change and shows the effect on customer due dates.",
-      ] },
-      { id: "p2", name: "Production reporting", levels: [
-        "Output is recorded on paper at the end of the shift.",
-        "Data is entered by hand into a spreadsheet or system after the shift.",
-        "Quantity, scrap and downtime are recorded at the workstation as they happen.",
-        "Machine data flows in automatically and is used to analyse effectiveness (for example OEE).",
-      ] },
-      { id: "p3", name: "Quality and batch traceability", levels: [
-        "Quality is checked visually; records are on paper.",
-        "Inspection results are in spreadsheets, not linked to the batch.",
-        "Every batch can be traced in the system from raw material to customer.",
-        "Quality data is analysed statistically to prevent defects.",
-      ] },
-      { id: "p4", name: "Equipment maintenance", levels: [
-        "We repair things when they break.",
-        "There is a preventive maintenance schedule in a spreadsheet.",
-        "Maintenance is planned and logged in a system with history per machine.",
-        "Maintenance is planned from machine condition data.",
+      { id: "p4", name: "Quality, traceability and complaints", levels: [
+        "Quality is checked visually; records and complaints are on paper or in emails.",
+        "Inspection results and complaints are in spreadsheets, not linked to the batch.",
+        "Every batch is traced in the system from raw material to customer; complaints are logged in a system linked to the order.",
+        "Quality data and the causes of complaints are analysed regularly and lead to product or process changes.",
       ] },
     ],
   },
   {
-    id: "data", name: "Data and technology foundation",
-    question: "Is there one source of truth for items, customers and prices?",
-    data: "Cloud services: 30.1% vs 66.8%; data analytics: 33.7% vs 52.0%; artificial intelligence: 13.3% vs 30.4% (50–249 employees, 2025).",
-    src: [3, 6, 2],
-    criteria: [
-      { id: "d1", name: "Master data", levels: [
+    id: "data", name: "Data",
+    text: "How data is created, maintained, shared and used.",
+    data: "Data analytics: 33.7% vs 52.0%; artificial intelligence: 13.3% vs 30.4% (50–249 employees, 2025).",
+    src: [6, 2],
+    questions: [
+      { id: "d1", name: "Master data (items, customers, suppliers)", levels: [
         "Items, customers and suppliers are repeated across files with different codes.",
-        "There is a master register in the ERP, but with duplicates and incomplete fields.",
+        "There is a master register in the system, but with duplicates and incomplete fields.",
         "There is one source of master data and rules for who creates and maintains it.",
-        "Master data quality is measured and has an owner with time set aside for it.",
+        "Master data quality is measured, and the owner has time set aside for it.",
       ] },
-      { id: "d2", name: "System integration", levels: [
-        "Systems are not connected; data is moved by hand.",
+      { id: "d2", name: "Connectivity and data exchange", levels: [
+        "Systems are not connected; data is moved by hand, mostly through Excel.",
         "Data is transferred by exporting and importing files.",
-        "Core systems (ERP, CRM, warehouse, production) exchange data automatically.",
+        "Core systems (finance, sales, warehouse, production) exchange data automatically.",
         "New applications connect in a standard way (API), with no manual steps.",
       ] },
-      { id: "d3", name: "Reporting and analysis", levels: [
+      { id: "d3", name: "Reports and indicators", levels: [
         "Reports are built by hand in Excel when needed.",
         "Standard reports exist, but figures differ between departments.",
         "Key indicators are visible on a shared dashboard from one data source.",
-        "Data analysis, including forecasts, is part of routine decisions.",
+        "Indicators are reviewed regularly and decisions are made on them, not on one-off reports.",
       ] },
-      { id: "d4", name: "Infrastructure and cloud", levels: [
+      { id: "d4", name: "Analysis and forecasting", levels: [
+        "Data is not analysed beyond the basic reports.",
+        "Individual people analyse data in Excel for a specific question.",
+        "Data analysis (for example sales, costs, scrap) is part of routine decisions.",
+        "Forecasting and automation, including artificial intelligence, run on well-ordered data and are checked against results.",
+      ] },
+    ],
+  },
+  {
+    id: "tools", name: "Tools",
+    text: "Which systems are used, how well they are connected and how well they are protected.",
+    data: "CRM: 16.8% vs 43.8%; BI: 12.3% vs 34.3%; cloud services: 30.1% vs 66.8% (50–249 employees, 2025). At least 5 of 11 cybersecurity measures: 31.3% vs 56.9% (all enterprises with 10+ employees, 2024).",
+    src: [5, 3, 9],
+    questions: [
+      { id: "t1", name: "Enterprise resource planning (ERP)", levels: [
+        "Finance, stock and orders are kept in separate programs or spreadsheets.",
+        "There is an ERP or accounting program covering finance and part of the warehouse.",
+        "The ERP covers finance, orders, stock and production and is used by all departments concerned.",
+        "Use of key functions is tracked, and the reasons for working around it in Excel are removed.",
+      ] },
+      { id: "t2", name: "Customers and quotes (CRM)", levels: [
+        "Customer contacts and history live in emails and personal notes; quotes are made by hand.",
+        "There is a CRM or shared spreadsheet, but it is filled in patchily; quotes follow a template.",
+        "All salespeople work in one CRM linked to quotes and orders; prices and stock are current.",
+        "CRM data is used to forecast sales, and the margin per quote is visible upfront.",
+      ] },
+      { id: "t3", name: "Cloud and infrastructure", levels: [
         "A server in the office, with no clear support or backups.",
         "Some services are in the cloud, with no overall policy.",
-        "It is clear what runs in the cloud and what on-premises, with contracted support and backups.",
+        "It is clear what runs in the cloud and what on-premises; support and backups are contracted.",
         "Infrastructure is monitored and scaled, and costs are tracked per service.",
       ] },
-    ],
-  },
-  {
-    id: "people", name: "People and organisation",
-    question: "Does every core process have an owner, and is there time for the change?",
-    data: "Employ ICT specialists: 31.5% vs 43.0% (50–249 employees, 2024). In a 2025 survey by the Bulgarian Industrial Association, 40% of firms named a lack of digital skills as the main obstacle.",
-    src: [7, 9],
-    criteria: [
-      { id: "h1", name: "Digital skills", levels: [
-        "Skills depend on individuals; there is no training.",
-        "Training happens only when a new system is introduced.",
-        "There is a skills plan by role and regular training.",
-        "Skills are assessed, and key users train their colleagues.",
-      ] },
-      { id: "h2", name: "Ownership of processes and data", levels: [
-        "Nobody owns a process end to end.",
-        "Responsibility sits with departments; problems between departments have no owner.",
-        "Every core process and every master data set has a named owner.",
-        "Owners manage their processes with indicators and initiate improvements themselves.",
-      ] },
-      { id: "h3", name: "Capacity for change", levels: [
-        "No one inside the firm can lead digital projects.",
-        "Projects are led by the software vendor.",
-        "There is an internal project lead or IT owner with time set aside.",
-        "A team leads changes consistently and measures the effect.",
-      ] },
-    ],
-  },
-  {
-    id: "risk", name: "Risk, security and compliance",
-    question: "Can we show a customer or auditor evidence of our security measures?",
-    data: "At least 5 of 11 cybersecurity measures: 31.3% vs 56.9% in the EU, the lowest share in the EU (all enterprises with 10+ employees, 2024).",
-    src: [9],
-    criteria: [
-      { id: "r1", name: "Basic cybersecurity measures", levels: [
+      { id: "t4", name: "Cybersecurity: technical measures", levels: [
         "Antivirus and passwords, nothing more.",
         "Some measures are in place (for example backups), but not systematically.",
         "Multi-factor authentication, regular backups, updates and staff training are in place.",
         "Measures are tested regularly, for example with a penetration test and a restore test.",
       ] },
-      { id: "r2", name: "Customer and regulatory requirements", levels: [
-        "We do not know whether NIS2 or our customers' requirements apply to us.",
-        "We answer security questionnaires when they arrive, without evidence.",
-        "We have documented policies and evidence we can show a customer or auditor.",
-        "Security is part of risk management and is reported to management.",
-      ] },
-      { id: "r3", name: "Business continuity", levels: [
-        "There is no plan for what to do if systems stop.",
-        "We know which systems are critical, but the plan is untested.",
-        "A recovery plan with time and data-loss targets, tested at least yearly.",
-        "The plan is improved after every incident or test.",
-      ] },
-      { id: "r4", name: "Access and personal data", levels: [
-        "Access is shared; accounts of people who have left stay active.",
-        "Access is granted on request, with no periodic review.",
-        "Rights are role-based and reviewed periodically; personal data processing is documented.",
-        "Access is monitored and unusual activity is detected automatically.",
-      ] },
     ],
   },
   {
-    id: "value", name: "Value and investment",
-    question: "Do we know what each digital investment delivers?",
-    data: "According to the European Commission, support measures have not yet led to large-scale change, and investment in intangible assets is lower.",
-    src: [9],
-    criteria: [
-      { id: "v1", name: "Business case", levels: [
-        "Purchases are made without assessing the benefit.",
-        "The cost is assessed, but not the expected benefit.",
-        "Every project has an expected benefit in money or time and an indicator to check it.",
-        "Benefits are measured after go-live and shape the next decisions.",
+    id: "governance", name: "Governance",
+    text: "Goals, ownership, skills, security and investment.",
+    data: "ICT specialists: 31.5% vs 43.0% (50–249 employees, 2024). In a 2025 survey by the Bulgarian Industrial Association, 40% of firms named a lack of digital skills as the main obstacle. According to the European Commission, support measures have not yet led to large-scale change.",
+    src: [7, 9],
+    questions: [
+      { id: "g1", name: "Goals and roadmap", levels: [
+        "No written digitalisation goals; purchases react to a problem or an offer.",
+        "A list of projects by department, not linked to business goals.",
+        "3–5 digital goals are derived from the strategy and key customers' requirements; there is a 12-month roadmap with owners and deadlines.",
+        "Goals and roadmap are reviewed at least quarterly against measured results and adjusted.",
       ] },
-      { id: "v2", name: "Budget and funding", levels: [
-        "No budget; we spend as needed.",
-        "There is an annual IT budget, mostly for maintenance.",
-        "There is a development budget tied to the roadmap, including a check for funding programmes.",
-        "Investments are managed as a portfolio with priorities and periodic review.",
+      { id: "g2", name: "Ownership and skills", levels: [
+        "Nobody owns a process or data end to end; digitalisation is \"IT's job\".",
+        "Responsibility sits with departments; problems between departments have no owner.",
+        "Every core process and master data set has an owner; there is an internal lead for digital projects with time set aside.",
+        "There is a skills plan by role; owners manage their processes with indicators and initiate improvements themselves.",
       ] },
-      { id: "v3", name: "Use of what has been implemented", levels: [
-        "Implemented systems are partly used or bypassed with Excel.",
-        "We know which modules are unused, but nothing changes.",
-        "Use of key functions is tracked and the reasons for workarounds are removed.",
-        "Benefits are reported regularly and unused licences are cancelled.",
+      { id: "g3", name: "Security, compliance and customer requirements", levels: [
+        "We do not know whether NIS2 or our customers' requirements apply to us.",
+        "We answer security questionnaires when they arrive, without evidence.",
+        "We have documented policies, a recovery plan and evidence we can show a customer or auditor.",
+        "Security is part of risk management, reported to management, and improved after every incident or test.",
+      ] },
+      { id: "g4", name: "Investment and benefits", levels: [
+        "Purchases are made without assessing the benefit and without a budget.",
+        "The cost is assessed, but not the expected benefit; the IT budget is for maintenance.",
+        "Every project has an expected benefit and an indicator; there is a development budget and a check for funding programmes.",
+        "Benefits are measured after go-live and shape the next decisions; what is not used is discontinued.",
       ] },
     ],
   },
@@ -402,15 +265,15 @@ export const DIMENSIONS_EN = [
 
 export const PRINCIPLES_WP_EN = [
   { name: "Start from the management decision", text: "The assessment answers a specific question: for example, which investment to make first, or what the next large customer will ask for. Without such a question, nobody owns the result." },
-  { name: "Report a profile, not one number", text: "An average hides the bottleneck. Show the level for each dimension and its weakest criterion." },
-  { name: "Targets follow strategy", text: "Not every dimension needs to reach level 4. For most dimensions, level 3 is the realistic target; a higher level makes sense where it is a source of advantage." },
-  { name: "End with a roadmap", text: "The assessment ends with a 90-day plan and a 12-month roadmap with owners, not with a heat map." },
+  { name: "Report a profile, not just a number", text: "The overall level is an average and can hide a bottleneck. Also show the average score for each area and the weakest questions." },
+  { name: "Targets follow strategy", text: "Not every area needs to reach level 4. In our judgement, level 3 is the realistic target for most firms; a higher level makes sense where it is a source of advantage." },
+  { name: "End with priorities and a plan", text: "The assessment ends with the choice of the weakest area, a 90-day plan and a 12-month roadmap with owners, not with a coloured map." },
 ];
 
 export const PROCESS_EN = [
-  { name: "Decision and scope", when: "Week 1", text: "State the management decision the assessment will support. Define the scope (sites, product lines, markets), the sponsor in management and the target level for each dimension." },
+  { name: "Decision and scope", when: "Week 1", text: "State the management decision the assessment will support. Define the scope (sites, product lines, markets), the sponsor in management and the targets for each area." },
   { name: "Evidence", when: "Weeks 1–3", text: "6–8 interviews with managers and key users; an inventory of the systems and files in use; 2–3 on-site process walk-throughs, for example one export order from enquiry to payment; about 15 hard data points, such as the share of orders keyed in by hand, time from order to invoice, number of duplicates in master data, scrap, and days to payment." },
-  { name: "Scoring and calibration", when: "Week 4", text: "Two people score each criterion independently from the evidence. Differences are resolved in a workshop with management: every score must have evidence behind it." },
+  { name: "Scoring and calibration", when: "Week 4", text: "Two people score each of the 16 questions independently from the evidence. Differences are resolved in a workshop with management: every score must have evidence behind it." },
   { name: "Priorities and plan", when: "Weeks 5–6", text: "Gaps against the targets are ranked by their effect on the management decision. The result is a 90-day plan and a 12-month roadmap." },
 ];
 
@@ -427,36 +290,36 @@ export const HYPOTHESES_EN = [
     name: "Most firms have an ERP, but master data is weak and the export interface runs on Excel.",
     context: "Eurostat data puts the first part in doubt: only 41.9% of Bulgarian firms with 50–249 employees report using an ERP (2025). The hypothesis may hold for exporters but not for the average firm.",
     src: [5],
-    test: "A systems inventory and a walk-through of one export order: the number of manual hand-offs and of files outside the ERP.",
+    test: "The Data area (master data, connectivity) compared with Tools (ERP); a systems inventory and a walk-through of one export order: the number of manual hand-offs and of files outside the ERP.",
   },
   {
     name: "The binding constraint is people and ownership, not technology spend.",
     context: "In a 2025 survey of 847 firms by the Bulgarian Industrial Association, 40% named a lack of digital skills as the main obstacle, and 33% named financial constraints.",
     src: [9],
-    test: "Scores on the people and ownership criteria compared with the technology criteria; a check whether every project has an owner with time set aside.",
+    test: "The Governance area (ownership and skills question) compared with the Tools area; a check whether every project has an owner with time set aside.",
   },
   {
     name: "Production data capture lags behind the digitisation of sales and finance.",
     context: "There is no current national data on shop-floor digitalisation, so this is a gap in the evidence, not a finding.",
     src: [],
-    test: "Comparing the scores for \"Production and operations\" with those for \"Customers\" and \"Order-to-cash\" within the same firm.",
+    test: "Comparing, within the same firm, the question \"Production: planning and reporting\" with \"From enquiry to payment\" (Processes) and with \"Reports and indicators\" (Data).",
   },
   {
     name: "Security readiness is below what key foreign customers will soon ask for.",
     context: "In 2024, 31.3% of Bulgarian enterprises applied at least 5 of 11 security measures, against 56.9% in the EU. In a spring 2025 pulse survey by the Bulgarian Industrial Association, only 9.4% of firms considered themselves fully ready for NIS2.",
     src: [9],
-    test: "Comparing the measures in place with the security questionnaires received from customers in the last 12 months.",
+    test: "The questions \"Cybersecurity: technical measures\" and \"Security, compliance and customer requirements\", compared with the security questionnaires received from customers in the last 12 months.",
   },
   {
     name: "Funding programmes are used for tools rather than process change.",
     context: "The European Commission notes that support measures have not yet led to large-scale change in SME digital maturity.",
     src: [9],
-    test: "A review of funded projects: do they include a process change, an owner and a measurable benefit, or only the purchase of software and hardware?",
+    test: "The question \"Investment and benefits\" and a review of funded projects: do they include a process change, an owner and a measurable benefit, or only the purchase of software and hardware?",
   },
 ];
 
 /* ------------------------------------------------------------------ narrative */
-// x = { cite, indicatorTable, fwTable, dimTable, levelTable, lensTable, criteriaAppendix, srcUrl, P }
+// x = { cite, indicatorTable, fwTable, areaTable, levelTable, criteriaAppendix, srcUrl, P }
 export const sectionsEn = (x) => {
   const c = x.cite;
   return [
@@ -468,7 +331,7 @@ export const sectionsEn = (x) => {
               <li><strong>The artificial intelligence gap is widening:</strong> for firms with 50–249 employees it grew from 7.5 percentage points in 2023 to 17.1 points in 2025. ${c(2)}</li>
               <li><strong>On security, Bulgaria ranks last in the EU:</strong> 31.3% of Bulgarian enterprises apply at least 5 of 11 cybersecurity measures, against 56.9% in the EU, the lowest share in the EU (2024). ${c(9)}</li>
               <li><strong>We reviewed 6 consulting frameworks and 1 public EU tool.</strong> All combine strategy and operations, but their benchmarks are built on large companies.</li>
-              <li><strong>We propose an approach with 8 dimensions and 4 levels</strong>, with 30 observable criteria and a free self-assessment that runs entirely in your browser.</li>
+              <li><strong>We propose a framework with 4 areas and 4 levels</strong> (processes, data, tools, governance; 16 questions scored 1–4) and a free self-assessment that runs entirely in your browser.</li>
               <li><strong>Five hypotheses</strong> are set out for testing. There are no survey results yet.</li>
             </ul>
           </div>`],
@@ -502,24 +365,31 @@ export const sectionsEn = (x) => {
           <ul class="ticks">
             <li>All frameworks combine strategy and operations. Deloitte reports that focusing on only one of the two does not deliver the expected effect on profit and revenue. ${c(14)}</li>
             <li>Scales have 3 to 6 levels and describe a move from isolated initiatives to company-wide change. ${c(12, 13, 14, 15)}</li>
-            <li>KPMG separates two perspectives: how deliberately digitalisation is managed and how widely it is used. ${c(15)} We borrow this idea.</li>
+            <li>KPMG separates two perspectives: how deliberately digitalisation is managed and how widely it is used. ${c(15)}</li>
             <li>Consulting benchmarks are built mainly on large companies. For a 60-person firm, a comparison with "leaders" is less useful than a profile against its own targets.</li>
           </ul>`],
 
-    ["podhod", "4. An eight-dimension assessment approach", `
-          <p class="callout callout--plain"><strong>MSP Compass's own approach.</strong> It is built from the frameworks reviewed and adapted to firms with 30–150 employees. It has not yet been tested with a survey.</p>
+    ["podhod", "4. The assessment framework: four areas, four levels", `
+          <p class="callout callout--plain"><strong>MSP Compass's own framework.</strong> It is built from the frameworks reviewed and adapted to firms with 30–150 employees. The questionnaire is a draft: it has not yet been tested with a survey, and it will be reviewed by 2–3 SME owners before it is used in one.</p>
           <h3 class="t-h3">Four principles</h3>
           <ol class="steps-big">
             ${PRINCIPLES_WP_EN.map((p) => `<li><div class="stack stack--xs"><h4 class="t-h4">${p.name}</h4><p class="t-body">${p.text}</p></div></li>`).join("\n            ")}
           </ol>
-          <h3 class="t-h3">Eight dimensions</h3>
-          ${x.dimTable}
           <h3 class="t-h3">Four levels</h3>
-          <p class="t-body">Each of the 30 criteria has a description for every level that can be checked on site. The full list is in the <a href="#${x.P}kriterii">appendix</a> and in the <a href="samoocenka-digitalna-zrelost.html">self-assessment</a> (in Bulgarian).</p>
+          <p class="t-body">A firm is placed on one of four levels by the average of its answers.</p>
           ${x.levelTable}
-          <h3 class="t-h3">Two perspectives</h3>
-          <p class="t-body">Each dimension also gets two questions: how deliberately it is managed and how widely it is used. A firm can have a well-managed project used in only one department, or the reverse. The two scores show where the problem lies.</p>
-          ${x.lensTable}`],
+          <h3 class="t-h3">Four areas</h3>
+          <p class="t-body">Four areas are scored: processes, data, tools and governance. Each has four questions, and each question is answered with a score from 1 to 4. For every question there is a description of what each score looks like, so that it can be checked on site. The full list is in the <a href="#${x.P}kriterii">appendix</a> and in the <a href="samoocenka-digitalna-zrelost.html">self-assessment</a>.</p>
+          ${x.areaTable}
+          <h3 class="t-h3">How the score is calculated</h3>
+          <ol class="steps-big">
+            <li><p class="t-body">Each of the 16 questions is answered with a score from 1 to 4.</p></li>
+            <li><p class="t-body">The area score is the average of its four answers.</p></li>
+            <li><p class="t-body">The overall score is the average of all 16 answers.</p></li>
+            <li><p class="t-body">The level follows the thresholds in the table above, for the overall score and for each area. A score of exactly 1.75 or 2.5 falls in the higher level; exactly 3.25 is level 3.</p></li>
+            <li><p class="t-body">The priority is the area with the lowest average and, within it, the questions with the lowest scores.</p></li>
+          </ol>
+          <p class="t-body"><strong>Limits.</strong> A self-assessment is subjective, and an average can hide a weak spot, which is why the results always show the weakest area and question. When a consultant carries out the assessment, every answer is backed by evidence (see the next section).</p>`],
 
     ["proces", "5. The process: 4–6 weeks", `
           <ol class="steps-big">
@@ -533,7 +403,7 @@ export const sectionsEn = (x) => {
 
     ["mostove", "7. Tools for the transition", `
           <h3 class="t-h3">Self-assessment</h3>
-          <p class="t-body">The <a href="samoocenka-digitalna-zrelost.html">self-assessment</a> (in Bulgarian) uses the same 30 criteria. It shows a profile by dimension, the weakest criterion in each dimension and what the next level looks like. It is calculated entirely in your browser; nothing is sent.</p>
+          <p class="t-body">The <a href="samoocenka-digitalna-zrelost.html">self-assessment</a> uses the same 16 questions. It shows your level, the score for each area, the weakest area and what the next level looks like for its weakest questions. It is calculated entirely in your browser; nothing is sent.</p>
           <h3 class="t-h3">Assessment through a European Digital Innovation Hub</h3>
           <p class="t-body">Bulgaria has 12 European Digital Innovation Hubs (EDIH), funded with EUR 31.8 million under the PRIDST programme. ${c(9)} They apply the EU-wide DMA tool before and after their support. ${c(18)} According to the European Commission, access to their services is hampered by administrative complexity. ${c(9)} The list of hubs is in the <a href="${x.srcUrl(21)}" rel="noopener">Commission's catalogue</a>. ${c(21)}</p>
           <h3 class="t-h3">Funding programmes</h3>
@@ -554,7 +424,7 @@ export const sectionsEn = (x) => {
           <p class="callout callout--plain"><strong>Interpretation.</strong> This section is our reading of the sources, not established fact.</p>
           <h3 class="t-h4">Data and AI foundations become a precondition</h3>
           <p class="t-body">Fact: among firms with 50–249 employees, AI use in Bulgaria rose from 5.5% in 2023 to 13.3% in 2025, while in the EU it rose from 13.1% to 30.4%. ${c(2)} The European Commission recommends that Bulgaria accelerate the use of AI, cloud and data analytics among SMEs through more advisory support and skills. ${c(9)}</p>
-          <p class="t-body">Interpretation: AI only pays off on top of orderly master data and connected systems. For most mid-sized firms the first step towards AI is probably the "Data and technology foundation" dimension, not a new tool.</p>
+          <p class="t-body">Interpretation: AI only pays off on top of orderly master data and connected systems. For most mid-sized firms the first step towards AI is probably the "Data" area, not a new tool.</p>
           <h3 class="t-h4">Security and data become buyer requirements</h3>
           <p class="t-body">Fact: in February 2026 Bulgaria transposed the NIS2 Directive into its Cybersecurity Act. It covers 18 sectors, with stricter risk management and reporting requirements for medium and large businesses. ${c(9)} In a spring 2025 pulse survey by the Bulgarian Industrial Association, only 9.4% of firms considered themselves fully ready, and more than a third had not started preparing or were unaware of their obligations. ${c(9)}</p>
           <p class="t-body">Interpretation: customers within the scope of NIS2 will ask their suppliers for more evidence of security. For exporters, security questionnaires are likely to become part of the commercial conversation.</p>`],
@@ -570,8 +440,8 @@ export const sectionsEn = (x) => {
             </li>`).join("\n            ")}
           </ol>`],
 
-    ["kriterii", "Appendix: 30 criteria with level definitions", `
-          <p class="t-body no-print">Open a dimension to see its criteria. When printing, all of them open automatically.</p>
+    ["kriterii", "Appendix: 16 questions with a description for each score", `
+          <p class="t-body no-print">Open an area to see its questions. When printing, all of them open automatically.</p>
           ${x.criteriaAppendix}`],
 
     ["metodologia", "Methodological notes and limits", `
@@ -596,13 +466,13 @@ export const TOC_EN = [
   ["zashto", "1. Why this matters"],
   ["dnes", "2. Where we stand today"],
   ["ramki", "3. What consulting frameworks offer"],
-  ["podhod", "4. Eight-dimension approach"],
+  ["podhod", "4. The assessment framework"],
   ["proces", "5. The process: 4–6 weeks"],
   ["kapani", "6. Five pitfalls"],
   ["mostove", "7. Tools for the transition"],
   ["posoka", "8. Where requirements are heading"],
   ["hipotezi", "9. Hypotheses to test"],
-  ["kriterii", "Appendix: 30 criteria"],
+  ["kriterii", "Appendix: 16 questions"],
   ["metodologia", "Methodological notes"],
   ["iztochnici", "Sources"],
 ];

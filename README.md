@@ -11,24 +11,24 @@ It's plain HTML, CSS and JS with no framework. Open `index.html` directly, or ho
 | `index.html` | Intro: what MSP Compass is, the latest whitepaper, how we work (four principles) |
 | `analizi.html` | Whitepapers index |
 | `digitalna-zrelost-sredni-iznositeli.html` | Whitepaper no. 1: digital maturity of Bulgarian mid-sized exporters (Bulgarian, with an English summary) |
-| `samoocenka-digitalna-zrelost.html` | Self-assessment: 30 criteria in 8 dimensions, scored in the browser |
+| `samoocenka-digitalna-zrelost.html` | Self-assessment: 16 questions in 4 areas, scored in the browser; bilingual |
 | `kontakti.html` | Email contact only; no form and no data collection |
 
-Every page has a BG/EN toggle. Bulgarian is the default. The whitepaper exists in full in both languages; the English version appears only when the visitor switches to EN (English anchors carry the prefix `en-`). The self-assessment is in Bulgarian, with an English note in EN mode.
+Every page has a BG/EN toggle. Bulgarian is the default. The whitepaper exists in full in both languages; the English version appears only when the visitor switches to EN (English anchors carry the prefix `en-`). The self-assessment is bilingual too: questions and results switch language with the toggle.
 
 The whitepaper is also exported on every build to `output/2026-11-03-digitalna-zrelost-sredni-iznositeli.md` (Bulgarian) and `output/2026-11-03-digitalna-zrelost-sredni-iznositeli-en.md` (English).
 
 ## Privacy
 
 - The site makes no requests to other servers. Fonts are self-hosted in `assets/fonts/` (SIL Open Font License; licence files included).
-- The self-assessment sends nothing anywhere. Answers stay in the browser's `localStorage` (key `msp-dma-v1`) until the visitor clicks "Изчисти отговорите".
+- The self-assessment sends nothing anywhere. Answers stay in the browser's `localStorage` (key `msp-dma-v2`) until the visitor clicks "Изчисти отговорите".
 - No analytics, no cookies, no forms. `localStorage` also remembers the chosen language and theme.
 
 ## Editing content
 
 | What | Where |
 |---|---|
-| Whitepaper data (Bulgarian): figures, frameworks, 8 dimensions, 30 criteria, hypotheses, sources | `scripts/whitepaper.mjs` |
+| Whitepaper data (Bulgarian): figures, frameworks, the 4 levels, 4 areas and 16 questions, hypotheses, sources | `scripts/whitepaper.mjs` |
 | Whitepaper data and narrative (English), same ids and source numbers | `scripts/whitepaper-en.mjs` |
 | Bulgarian whitepaper narrative and all page templates | `scripts/build-pages.mjs` |
 | Site-wide copy (principles, email) | `scripts/content.mjs` |

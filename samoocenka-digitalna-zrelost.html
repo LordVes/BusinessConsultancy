@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Самооценка на цифровата зрялост · МСП Компас</title>
-  <meta name="description" content="Безплатна самооценка на цифровата зрялост в 8 измерения и 30 критерия за фирми с 30–150 заети. Изчислява се във вашия браузър; нищо не се изпраща.">
+  <meta name="description" content="Безплатна самооценка на цифровата зрялост: 16 въпроса в 4 области (процеси, данни, инструменти, управление) и 4 нива. Изчислява се във вашия браузър; нищо не се изпраща.">
   <meta name="theme-color" content="#0D2240">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%0A%20%20%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2223%22%20fill%3D%22%230D2240%22%2F%3E%0A%20%20%3Cpolygon%20points%3D%2244%2C24%2024%2C20%2024%2C28%22%20fill%3D%22%23C2CFE2%22%2F%3E%0A%20%20%3Cpolygon%20points%3D%224%2C24%2024%2C20%2024%2C28%22%20fill%3D%22%23C2CFE2%22%2F%3E%0A%20%20%3Cpolygon%20points%3D%2224%2C3.5%2028.5%2C24%2019.5%2C24%22%20fill%3D%22%23DDB257%22%2F%3E%0A%20%20%3Cpolygon%20points%3D%2224%2C44.5%2028.5%2C24%2019.5%2C24%22%20fill%3D%22%233AAFAA%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%223%22%20fill%3D%22%230D2240%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E">
   <meta property="og:site_name" content="МСП Компас">
   <meta property="og:locale" content="bg_BG">
   <meta property="og:title" content="Самооценка на цифровата зрялост · МСП Компас">
-  <meta property="og:description" content="Безплатна самооценка на цифровата зрялост в 8 измерения и 30 критерия за фирми с 30–150 заети. Изчислява се във вашия браузър; нищо не се изпраща.">
+  <meta property="og:description" content="Безплатна самооценка на цифровата зрялост: 16 въпроса в 4 области (процеси, данни, инструменти, управление) и 4 нива. Изчислява се във вашия браузър; нищо не се изпраща.">
   <meta property="og:type" content="website">
   <link rel="preload" href="assets/fonts/source-serif-4-cyrillic-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-sans-3-cyrillic-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -1133,6 +1133,15 @@ a:hover .art svg { transform: scale(1.04); }
   .data-table--stack .data-table__group th { padding: var(--space-2) var(--space-3); }
 }
 @media (max-width: 719px) { .data-table--stack caption { display: block; width: 100%; } }
+
+/* ---------- Four-area framework additions (Nov 2026) ---------- */
+.mini-list { display: flex; flex-direction: column; gap: var(--space-1); padding: 0; margin: 0; list-style: none; }
+.mini-list li { position: relative; padding-left: var(--space-4); }
+.mini-list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; background: var(--color-accent-teal); }
+.lvl--xl { width: 64px; height: 64px; font-size: 2rem; font-family: var(--font-family-display); }
+.dma-level { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-5); padding: var(--space-5); background: var(--color-bg-subtle); border-left: 4px solid var(--color-accent-gold); }
+.dma-level > div { display: flex; flex-direction: column; gap: var(--space-1); }
+@media print { .dma-level { break-inside: avoid; } }
   </style>
   <script>try{var d=document.documentElement,t=localStorage.getItem("msp-theme"),l=localStorage.getItem("msp-lang");if(t==="light"||t==="dark")d.setAttribute("data-theme",t);if(l==="en"){d.setAttribute("data-lang","en");d.lang="en";document.title=d.getAttribute("data-title-en")}}catch(e){}</script>
 </head>
@@ -1195,8 +1204,8 @@ a:hover .art svg { transform: scale(1.04); }
         <div class="page-hero__copy">
           <nav aria-label="Път"><ol class="crumbs"><li><a href="index.html"><span data-l="bg">Начало</span><span data-l="en" lang="en">Home</span></a></li><li aria-current="page"><span data-l="bg">Самооценка</span><span data-l="en" lang="en">Self-assessment</span></li></ol></nav>
           <p class="t-label t-label--gold"><span data-l="bg">Инструмент</span><span data-l="en" lang="en">Tool</span></p>
-          <h1 class="t-h1">Самооценка на цифровата зрялост</h1>
-          <p class="t-lead">30 критерия в 8 измерения, по подхода от анализа „Цифровата зрялост на средните износители“. Около 20 минути.</p>
+          <h1 class="t-h1"><span data-l="bg">Самооценка на цифровата зрялост</span><span data-l="en" lang="en">Digital maturity self-assessment</span></h1>
+          <p class="t-lead"><span data-l="bg">16 въпроса в 4 области: процеси, данни, инструменти и управление. Около 10 минути.</span><span data-l="en" lang="en">16 questions in 4 areas: processes, data, tools and governance. About 10 minutes.</span></p>
           
         </div>
       </div>
@@ -1205,542 +1214,212 @@ a:hover .art svg { transform: scale(1.04); }
     <section class="section">
       <div class="container article">
         <div class="article__main">
-          <div class="notice" data-l="en" lang="en"><strong>In English.</strong> This self-assessment is in Bulgarian. It runs entirely in your browser: answers are never sent anywhere, and are kept only in this browser so you can come back later. Use “Изчисти отговорите” to delete them.</div>
           <div class="callout">
-            <p class="t-label t-label--accent">Как работи</p>
+            <p class="t-label t-label--accent"><span data-l="bg">Как работи</span><span data-l="en" lang="en">How it works</span></p>
             <ul>
-              <li>За всеки критерий изберете описанието, което най-точно отговаря на това, което се вижда във фирмата днес. Ако се колебаете, изберете по-ниското ниво.</li>
-              <li>Не е нужно да попълните всичко. Резултатът се обновява след всеки отговор.</li>
-              <li>Целевото ниво по подразбиране е 3. Променете го там, където стратегията ви изисква друго.</li>
-              <li><strong>Поверителност:</strong> отговорите се изчисляват във вашия браузър и не се изпращат никъде. Пазят се само в този браузър, докато не натиснете „Изчисти отговорите“.</li>
+              <li><span data-l="bg">За всеки въпрос изберете описанието, което най-точно отговаря на това, което се вижда във фирмата днес. Ако се колебаете, изберете по-ниската оценка.</span><span data-l="en" lang="en">For each question, choose the description that best matches what you can see in the firm today. If in doubt, choose the lower score.</span></li>
+              <li><span data-l="bg">Всеки отговор е оценка от 1 до 4. Нивото се определя по средния резултат: под 1,75 е ниво 1; от 1,75 до 2,5 е ниво 2; от 2,5 до 3,25 е ниво 3; над 3,25 е ниво 4.</span><span data-l="en" lang="en">Each answer is a score from 1 to 4. The level follows the average score: below 1.75 is level 1; 1.75 to 2.5 is level 2; 2.5 to 3.25 is level 3; above 3.25 is level 4.</span></li>
+              <li><span data-l="bg">Не е нужно да попълните всичко. Резултатът се обновява след всеки отговор и е предварителен, докато не отговорите на всичките 16 въпроса.</span><span data-l="en" lang="en">You do not have to answer everything. The result updates after every answer and stays preliminary until all 16 questions are answered.</span></li>
+              <li><strong><span data-l="bg">Поверителност:</span><span data-l="en" lang="en">Privacy:</span></strong> <span data-l="bg">отговорите се изчисляват във вашия браузър и не се изпращат никъде. Пазят се само в този браузър, докато не натиснете „Изчисти отговорите“.</span><span data-l="en" lang="en">answers are calculated in your browser and are never sent anywhere. They are kept only in this browser until you press “Clear answers”.</span></li>
             </ul>
           </div>
           <form id="dma-form" class="dma-form" onsubmit="return false">
 
-          <fieldset class="dma-dim" id="dim-strategy">
-            <legend><span class="t-label t-label--accent">Измерение 1 от 8</span><span class="t-h3">Стратегия и лидерство</span></legend>
-            <p class="t-body">Свързани ли са цифровите проекти с конкретни бизнес решения и с изискванията на ключовите клиенти?</p>
-            <div class="dma-lenses">
-              <div class="field field--inline">
-                <label for="m-strategy">Управление: Колко целенасочено се управлява измерението?</label>
-                <select class="select input" id="m-strategy" name="m-strategy">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Никой не отговаря за него.</option><option value="2">2 · Има отговорник, но без цели и бюджет.</option><option value="3">3 · Има отговорник, цели и бюджет; напредъкът се преглежда редовно.</option><option value="4">4 · Управлява се с показатели и се коригира поне веднъж на тримесечие.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="u-strategy">Разпространение: Колко широко се използва в ежедневната работа?</label>
-                <select class="select input" id="u-strategy" name="u-strategy">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Само отделни хора.</option><option value="2">2 · Един отдел или една площадка.</option><option value="3">3 · Повечето засегнати отдели.</option><option value="4">4 · Навсякъде, включително с клиенти и доставчици.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="t-strategy">Целево ниво за това измерение (според стратегията)</label>
-                <select class="select input" id="t-strategy" name="t-strategy">
-                  
-                  <option value="1">1 · Ръчно и епизодично</option><option value="2">2 · Цифрови острови</option><option value="3" selected>3 · Интегрирано между функциите</option><option value="4">4 · Управлявано с данни и непрекъснато подобрявано</option>
-                </select>
-              </div>
-            </div>
+          <fieldset class="dma-dim" id="area-processes">
+            <legend><span class="t-label t-label--accent"><span data-l="bg">Област 1 от 4</span><span data-l="en" lang="en">Area 1 of 4</span></span><span class="t-h3"><span data-l="bg">Процеси</span><span data-l="en" lang="en">Processes</span></span></legend>
+            <p class="t-body"><span data-l="bg">Как се изпълнява работата от запитването до плащането и в цеха.</span><span data-l="en" lang="en">How work gets done from enquiry to payment and on the shop floor.</span></p>
             <fieldset class="dma-crit">
-              <legend>S1 · Цифрови цели, свързани с бизнес решение</legend>
+              <legend>P1 · <span data-l="bg">От запитване до плащане</span><span data-l="en" lang="en">From enquiry to payment</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="s1" value="1"><span class="lvl lvl--1">1</span><span>Няма писмени цели за цифровизация; проектите тръгват по инициатива на отделни хора.</span></label>
-                <label class="dma-opt"><input type="radio" name="s1" value="2"><span class="lvl lvl--2">2</span><span>Има списък с проекти по отдели, но без връзка с бизнес целите.</span></label>
-                <label class="dma-opt"><input type="radio" name="s1" value="3"><span class="lvl lvl--3">3</span><span>3–5 цифрови цели са изведени от бизнес стратегията и имат собственик и срок.</span></label>
-                <label class="dma-opt"><input type="radio" name="s1" value="4"><span class="lvl lvl--4">4</span><span>Целите се преглеждат поне веднъж на тримесечие спрямо измерени резултати и се коригират.</span></label>
+                <label class="dma-opt"><input type="radio" name="p1" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Поръчките и експортните документи (фактури, CMR) се въвеждат и изготвят ръчно, често повече от веднъж.</span><span data-l="en" lang="en">Orders and export documents (invoices, CMRs) are keyed in and prepared by hand, often more than once.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p1" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Поръчката се въвежда веднъж в система, но потвърждението и експортните документи се правят ръчно.</span><span data-l="en" lang="en">The order is entered once in a system, but confirmations and export documents are made by hand.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p1" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Поръчката минава от приемането до фактурата в една система без повторно въвеждане, а документите се генерират от системата.</span><span data-l="en" lang="en">The order runs from intake to invoice in one system without re-keying, and documents are generated by the system.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p1" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Времето и грешките от поръчка до плащане се измерват и намаляват целенасочено; документите се обменят електронно с клиенти, спедитори и банки.</span><span data-l="en" lang="en">Time and errors from order to payment are measured and deliberately reduced; documents are exchanged electronically with customers, forwarders and banks.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>S2 · Участие на ръководството</legend>
+              <legend>P2 · <span data-l="bg">Производство: планиране и отчитане</span><span data-l="en" lang="en">Production: planning and reporting</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="s2" value="1"><span class="lvl lvl--1">1</span><span>Цифровизацията е „работа на ИТ“ или на външна фирма.</span></label>
-                <label class="dma-opt"><input type="radio" name="s2" value="2"><span class="lvl lvl--2">2</span><span>Собственикът одобрява покупките, но не следи изпълнението.</span></label>
-                <label class="dma-opt"><input type="radio" name="s2" value="3"><span class="lvl lvl--3">3</span><span>Член на ръководството отговаря за цифровата пътна карта и докладва редовно.</span></label>
-                <label class="dma-opt"><input type="radio" name="s2" value="4"><span class="lvl lvl--4">4</span><span>Ръководството взима решения по данни от системите, а не по отделни справки в Excel.</span></label>
+                <label class="dma-opt"><input type="radio" name="p2" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Планът е на дъска или в главата на началник-цеха; произведеното се отчита на хартия в края на смяната.</span><span data-l="en" lang="en">The plan is on a whiteboard or in the shift supervisor's head; output is recorded on paper at the end of the shift.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p2" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Планът е в Excel; данните за производството се въвеждат ръчно след смяната.</span><span data-l="en" lang="en">The plan is in Excel; production data is entered by hand after the shift.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p2" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Планът се прави в система, свързана с поръчките и наличностите; количество, брак и престои се записват на работното място в момента.</span><span data-l="en" lang="en">The plan is made in a system linked to orders and stock; quantity, scrap and downtime are recorded at the workstation as they happen.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p2" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Планът се преизчислява при промяна; данни от машините постъпват автоматично и се използват за анализ на ефективността.</span><span data-l="en" lang="en">The plan recalculates on change; machine data flows in automatically and is used to analyse effectiveness.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>S3 · Пътна карта и приоритети</legend>
+              <legend>P3 · <span data-l="bg">Снабдяване, запаси и доставки</span><span data-l="en" lang="en">Purchasing, inventory and shipments</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="s3" value="1"><span class="lvl lvl--1">1</span><span>Няма план; покупките са реакция на проблем или на оферта.</span></label>
-                <label class="dma-opt"><input type="radio" name="s3" value="2"><span class="lvl lvl--2">2</span><span>Има план за следващата покупка, но не и последователност на стъпките.</span></label>
-                <label class="dma-opt"><input type="radio" name="s3" value="3"><span class="lvl lvl--3">3</span><span>Има пътна карта за 12 месеца с приоритети, зависимости и бюджет.</span></label>
-                <label class="dma-opt"><input type="radio" name="s3" value="4"><span class="lvl lvl--4">4</span><span>Пътната карта се обновява поне веднъж годишно спрямо постигнатото и промените на пазара.</span></label>
+                <label class="dma-opt"><input type="radio" name="p3" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Поръчките към доставчици се правят по опит; статусът на пратките се научава по телефона.</span><span data-l="en" lang="en">Supplier orders are placed from experience; shipment status comes from a phone call.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p3" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Наличностите са в система, но планирането е в Excel; статусът на пратките се следи на портала на всеки спедитор.</span><span data-l="en" lang="en">Stock is kept in a system, but planning is done in Excel; shipment status is checked on each forwarder's portal.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p3" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Нуждите от материали се изчисляват от системата; статусът на пратките се вижда в нашата система и се споделя с клиента.</span><span data-l="en" lang="en">Material needs are calculated by the system; shipment status is visible in our own system and shared with the customer.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p3" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Запасите и сроковете на доставчиците се оптимизират по данни; закъсненията се предвиждат и клиентът се уведомява автоматично.</span><span data-l="en" lang="en">Stock and supplier lead times are optimised with data; delays are predicted and the customer is notified automatically.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>S4 · Изисквания на ключовите клиенти</legend>
+              <legend>P4 · <span data-l="bg">Качество, проследимост и рекламации</span><span data-l="en" lang="en">Quality, traceability and complaints</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="s4" value="1"><span class="lvl lvl--1">1</span><span>Не знаем какви цифрови изисквания имат клиентите ни в чужбина.</span></label>
-                <label class="dma-opt"><input type="radio" name="s4" value="2"><span class="lvl lvl--2">2</span><span>Реагираме, когато клиентът постави изискване.</span></label>
-                <label class="dma-opt"><input type="radio" name="s4" value="3"><span class="lvl lvl--3">3</span><span>Изискванията на ключовите клиенти (формати, портали, сигурност) са описани и включени в плана.</span></label>
-                <label class="dma-opt"><input type="radio" name="s4" value="4"><span class="lvl lvl--4">4</span><span>Предвиждаме изискванията и ги използваме като предимство в преговорите.</span></label>
+                <label class="dma-opt"><input type="radio" name="p4" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Качеството се контролира визуално; записите и рекламациите са на хартия или в имейли.</span><span data-l="en" lang="en">Quality is checked visually; records and complaints are on paper or in emails.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p4" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Резултатите от контрола и рекламациите са в таблици, без връзка с партидата.</span><span data-l="en" lang="en">Inspection results and complaints are in spreadsheets, not linked to the batch.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p4" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Всяка партида се проследява в системата от суровината до клиента; рекламациите се водят в система, свързана с поръчката.</span><span data-l="en" lang="en">Every batch is traced in the system from raw material to customer; complaints are logged in a system linked to the order.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="p4" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Данните за качеството и причините за рекламации се анализират редовно и водят до промени в продукта или процеса.</span><span data-l="en" lang="en">Quality data and the causes of complaints are analysed regularly and lead to product or process changes.</span></span></label>
               </div>
             </fieldset>
           </fieldset>
 
-          <fieldset class="dma-dim" id="dim-customers">
-            <legend><span class="t-label t-label--accent">Измерение 2 от 8</span><span class="t-h3">Клиенти и пазари</span></legend>
-            <p class="t-body">Виждаме ли клиентите, офертите и каналите си на едно място?</p>
-            <div class="dma-lenses">
-              <div class="field field--inline">
-                <label for="m-customers">Управление: Колко целенасочено се управлява измерението?</label>
-                <select class="select input" id="m-customers" name="m-customers">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Никой не отговаря за него.</option><option value="2">2 · Има отговорник, но без цели и бюджет.</option><option value="3">3 · Има отговорник, цели и бюджет; напредъкът се преглежда редовно.</option><option value="4">4 · Управлява се с показатели и се коригира поне веднъж на тримесечие.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="u-customers">Разпространение: Колко широко се използва в ежедневната работа?</label>
-                <select class="select input" id="u-customers" name="u-customers">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Само отделни хора.</option><option value="2">2 · Един отдел или една площадка.</option><option value="3">3 · Повечето засегнати отдели.</option><option value="4">4 · Навсякъде, включително с клиенти и доставчици.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="t-customers">Целево ниво за това измерение (според стратегията)</label>
-                <select class="select input" id="t-customers" name="t-customers">
-                  
-                  <option value="1">1 · Ръчно и епизодично</option><option value="2">2 · Цифрови острови</option><option value="3" selected>3 · Интегрирано между функциите</option><option value="4">4 · Управлявано с данни и непрекъснато подобрявано</option>
-                </select>
-              </div>
-            </div>
+          <fieldset class="dma-dim" id="area-data">
+            <legend><span class="t-label t-label--accent"><span data-l="bg">Област 2 от 4</span><span data-l="en" lang="en">Area 2 of 4</span></span><span class="t-h3"><span data-l="bg">Данни</span><span data-l="en" lang="en">Data</span></span></legend>
+            <p class="t-body"><span data-l="bg">Как се създават, поддържат, споделят и използват данните.</span><span data-l="en" lang="en">How data is created, maintained, shared and used.</span></p>
             <fieldset class="dma-crit">
-              <legend>C1 · Данни за клиентите</legend>
+              <legend>D1 · <span data-l="bg">Основни данни (артикули, клиенти, доставчици)</span><span data-l="en" lang="en">Master data (items, customers, suppliers)</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="c1" value="1"><span class="lvl lvl--1">1</span><span>Контактите и историята са в имейли и в лични бележки на търговците.</span></label>
-                <label class="dma-opt"><input type="radio" name="c1" value="2"><span class="lvl lvl--2">2</span><span>Има CRM или обща таблица, но се попълва непълно.</span></label>
-                <label class="dma-opt"><input type="radio" name="c1" value="3"><span class="lvl lvl--3">3</span><span>Всички търговци работят в една CRM система, свързана с офертите и поръчките.</span></label>
-                <label class="dma-opt"><input type="radio" name="c1" value="4"><span class="lvl lvl--4">4</span><span>Данните от CRM се използват за прогноза на продажбите и за приоритизиране на клиенти.</span></label>
+                <label class="dma-opt"><input type="radio" name="d1" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Артикулите, клиентите и доставчиците се повтарят в различни файлове с различни кодове.</span><span data-l="en" lang="en">Items, customers and suppliers are repeated across files with different codes.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d1" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Има основен регистър в системата, но с дубликати и непълни полета.</span><span data-l="en" lang="en">There is a master register in the system, but with duplicates and incomplete fields.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d1" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Има един източник на основни данни и правила кой ги създава и поддържа.</span><span data-l="en" lang="en">There is one source of master data and rules for who creates and maintains it.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d1" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Качеството на основните данни се измерва, а отговорникът има отделено време за него.</span><span data-l="en" lang="en">Master data quality is measured, and the owner has time set aside for it.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>C2 · Оферти и ценообразуване</legend>
+              <legend>D2 · <span data-l="bg">Свързаност и обмен на данни</span><span data-l="en" lang="en">Connectivity and data exchange</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="c2" value="1"><span class="lvl lvl--1">1</span><span>Всяка оферта се прави ръчно в Word или Excel.</span></label>
-                <label class="dma-opt"><input type="radio" name="c2" value="2"><span class="lvl lvl--2">2</span><span>Има шаблони, но цените и наличностите се проверяват ръчно.</span></label>
-                <label class="dma-opt"><input type="radio" name="c2" value="3"><span class="lvl lvl--3">3</span><span>Офертите се генерират от система с актуални цени, наличности и срокове.</span></label>
-                <label class="dma-opt"><input type="radio" name="c2" value="4"><span class="lvl lvl--4">4</span><span>Маржът по оферта се вижда предварително и се анализира кои оферти печелим.</span></label>
+                <label class="dma-opt"><input type="radio" name="d2" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Системите не са свързани; данните се пренасят ръчно, предимно през Excel.</span><span data-l="en" lang="en">Systems are not connected; data is moved by hand, mostly through Excel.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d2" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Данните се прехвърлят чрез експорт и импорт на файлове.</span><span data-l="en" lang="en">Data is transferred by exporting and importing files.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d2" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Основните системи (финанси, продажби, склад, производство) обменят данни автоматично.</span><span data-l="en" lang="en">Core systems (finance, sales, warehouse, production) exchange data automatically.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d2" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Новите приложения се свързват по стандартен начин (API), без ръчна намеса.</span><span data-l="en" lang="en">New applications connect in a standard way (API), with no manual steps.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>C3 · Цифрови канали към чуждестранни клиенти</legend>
+              <legend>D3 · <span data-l="bg">Справки и показатели</span><span data-l="en" lang="en">Reports and indicators</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="c3" value="1"><span class="lvl lvl--1">1</span><span>Комуникацията е само по имейл и телефон.</span></label>
-                <label class="dma-opt"><input type="radio" name="c3" value="2"><span class="lvl lvl--2">2</span><span>Има уебсайт и каталог, но поръчки по електронен път не се приемат.</span></label>
-                <label class="dma-opt"><input type="radio" name="c3" value="3"><span class="lvl lvl--3">3</span><span>Ключовите клиенти поръчват или следят поръчките си по електронен път (портал, EDI или B2B магазин).</span></label>
-                <label class="dma-opt"><input type="radio" name="c3" value="4"><span class="lvl lvl--4">4</span><span>Цифровите канали носят измерим дял от продажбите и се развиват по данни за поведението на клиентите.</span></label>
+                <label class="dma-opt"><input type="radio" name="d3" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Справките се правят ръчно в Excel при нужда.</span><span data-l="en" lang="en">Reports are built by hand in Excel when needed.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d3" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Има стандартни справки, но цифрите се различават между отделите.</span><span data-l="en" lang="en">Standard reports exist, but figures differ between departments.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d3" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Ключовите показатели се виждат на общо табло от един източник на данни.</span><span data-l="en" lang="en">Key indicators are visible on a shared dashboard from one data source.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d3" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Показателите се преглеждат редовно и решенията се взимат по тях, а не по отделни справки.</span><span data-l="en" lang="en">Indicators are reviewed regularly and decisions are made on them, not on one-off reports.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>C4 · Рекламации и обратна връзка</legend>
+              <legend>D4 · <span data-l="bg">Анализ и прогнози</span><span data-l="en" lang="en">Analysis and forecasting</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="c4" value="1"><span class="lvl lvl--1">1</span><span>Рекламациите се водят на хартия или в имейли.</span></label>
-                <label class="dma-opt"><input type="radio" name="c4" value="2"><span class="lvl lvl--2">2</span><span>Рекламациите се записват в таблица, без анализ на причините.</span></label>
-                <label class="dma-opt"><input type="radio" name="c4" value="3"><span class="lvl lvl--3">3</span><span>Рекламациите се водят в система, свързана с поръчката и партидата.</span></label>
-                <label class="dma-opt"><input type="radio" name="c4" value="4"><span class="lvl lvl--4">4</span><span>Причините за рекламации се анализират редовно и водят до промени в продукта или процеса.</span></label>
+                <label class="dma-opt"><input type="radio" name="d4" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Данните не се анализират извън основните отчети.</span><span data-l="en" lang="en">Data is not analysed beyond the basic reports.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d4" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Отделни хора анализират данни в Excel за конкретен въпрос.</span><span data-l="en" lang="en">Individual people analyse data in Excel for a specific question.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d4" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Анализът на данни (например продажби, разходи, брак) е част от редовните решения.</span><span data-l="en" lang="en">Data analysis (for example sales, costs, scrap) is part of routine decisions.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="d4" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Прогнози и автоматизация, включително изкуствен интелект, се използват върху подредени данни и се проверяват спрямо резултатите.</span><span data-l="en" lang="en">Forecasting and automation, including artificial intelligence, run on well-ordered data and are checked against results.</span></span></label>
               </div>
             </fieldset>
           </fieldset>
 
-          <fieldset class="dma-dim" id="dim-o2c">
-            <legend><span class="t-label t-label--accent">Измерение 3 от 8</span><span class="t-h3">От поръчка до плащане и верига на доставки</span></legend>
-            <p class="t-body">Минава ли една експортна поръчка от запитването до плащането без повторно въвеждане?</p>
-            <div class="dma-lenses">
-              <div class="field field--inline">
-                <label for="m-o2c">Управление: Колко целенасочено се управлява измерението?</label>
-                <select class="select input" id="m-o2c" name="m-o2c">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Никой не отговаря за него.</option><option value="2">2 · Има отговорник, но без цели и бюджет.</option><option value="3">3 · Има отговорник, цели и бюджет; напредъкът се преглежда редовно.</option><option value="4">4 · Управлява се с показатели и се коригира поне веднъж на тримесечие.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="u-o2c">Разпространение: Колко широко се използва в ежедневната работа?</label>
-                <select class="select input" id="u-o2c" name="u-o2c">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Само отделни хора.</option><option value="2">2 · Един отдел или една площадка.</option><option value="3">3 · Повечето засегнати отдели.</option><option value="4">4 · Навсякъде, включително с клиенти и доставчици.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="t-o2c">Целево ниво за това измерение (според стратегията)</label>
-                <select class="select input" id="t-o2c" name="t-o2c">
-                  
-                  <option value="1">1 · Ръчно и епизодично</option><option value="2">2 · Цифрови острови</option><option value="3" selected>3 · Интегрирано между функциите</option><option value="4">4 · Управлявано с данни и непрекъснато подобрявано</option>
-                </select>
-              </div>
-            </div>
+          <fieldset class="dma-dim" id="area-tools">
+            <legend><span class="t-label t-label--accent"><span data-l="bg">Област 3 от 4</span><span data-l="en" lang="en">Area 3 of 4</span></span><span class="t-h3"><span data-l="bg">Инструменти</span><span data-l="en" lang="en">Tools</span></span></legend>
+            <p class="t-body"><span data-l="bg">Какви системи се използват, колко са свързани и колко са защитени.</span><span data-l="en" lang="en">Which systems are used, how well they are connected and how well they are protected.</span></p>
             <fieldset class="dma-crit">
-              <legend>O1 · Обработка на поръчки</legend>
+              <legend>T1 · <span data-l="bg">Система за управление на ресурсите (ERP)</span><span data-l="en" lang="en">Enterprise resource planning (ERP)</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="o1" value="1"><span class="lvl lvl--1">1</span><span>Поръчките се въвеждат ръчно от имейл или PDF, често повече от веднъж.</span></label>
-                <label class="dma-opt"><input type="radio" name="o1" value="2"><span class="lvl lvl--2">2</span><span>Поръчката се въвежда веднъж в ERP, но потвърждението и документите се правят ръчно.</span></label>
-                <label class="dma-opt"><input type="radio" name="o1" value="3"><span class="lvl lvl--3">3</span><span>Поръчката минава от приемането до фактурата в една система без повторно въвеждане.</span></label>
-                <label class="dma-opt"><input type="radio" name="o1" value="4"><span class="lvl lvl--4">4</span><span>Времето и грешките в цикъла „поръчка – плащане“ се измерват и намаляват целенасочено.</span></label>
+                <label class="dma-opt"><input type="radio" name="t1" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Финансите, складът и поръчките се водят в отделни програми или таблици.</span><span data-l="en" lang="en">Finance, stock and orders are kept in separate programs or spreadsheets.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t1" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Има ERP или счетоводна програма, която покрива финансите и част от склада.</span><span data-l="en" lang="en">There is an ERP or accounting program covering finance and part of the warehouse.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t1" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">ERP покрива финанси, поръчки, склад и производство и се ползва от всички засегнати отдели.</span><span data-l="en" lang="en">The ERP covers finance, orders, stock and production and is used by all departments concerned.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t1" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Използването на ключовите функции се следи, а причините за заобикаляне с Excel се отстраняват.</span><span data-l="en" lang="en">Use of key functions is tracked, and the reasons for working around it in Excel are removed.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>O2 · Експортни документи и фактуриране</legend>
+              <legend>T2 · <span data-l="bg">Клиенти и оферти (CRM)</span><span data-l="en" lang="en">Customers and quotes (CRM)</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="o2" value="1"><span class="lvl lvl--1">1</span><span>Фактури, CMR и придружителни документи се изготвят ръчно в Excel или Word.</span></label>
-                <label class="dma-opt"><input type="radio" name="o2" value="2"><span class="lvl lvl--2">2</span><span>Фактурите се издават от системата, но експортните документи се правят отделно.</span></label>
-                <label class="dma-opt"><input type="radio" name="o2" value="3"><span class="lvl lvl--3">3</span><span>Фактури и експортни документи се генерират от една система и се изпращат по електронен път.</span></label>
-                <label class="dma-opt"><input type="radio" name="o2" value="4"><span class="lvl lvl--4">4</span><span>Документите се обменят електронно с клиенти, спедитори и банки, с автоматични проверки.</span></label>
+                <label class="dma-opt"><input type="radio" name="t2" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Контактите и историята на клиентите са в имейли и лични бележки; офертите се правят ръчно.</span><span data-l="en" lang="en">Customer contacts and history live in emails and personal notes; quotes are made by hand.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t2" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Има CRM или обща таблица, но се попълва непълно; офертите са по шаблон.</span><span data-l="en" lang="en">There is a CRM or shared spreadsheet, but it is filled in patchily; quotes follow a template.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t2" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Всички търговци работят в една CRM система, свързана с офертите и поръчките; цените и наличностите са актуални.</span><span data-l="en" lang="en">All salespeople work in one CRM linked to quotes and orders; prices and stock are current.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t2" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Данните от CRM се използват за прогноза на продажбите, а маржът по оферта се вижда предварително.</span><span data-l="en" lang="en">CRM data is used to forecast sales, and the margin per quote is visible upfront.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>O3 · Снабдяване и запаси</legend>
+              <legend>T3 · <span data-l="bg">Облак и инфраструктура</span><span data-l="en" lang="en">Cloud and infrastructure</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="o3" value="1"><span class="lvl lvl--1">1</span><span>Поръчките към доставчици се правят по опит и по наличност „на око“.</span></label>
-                <label class="dma-opt"><input type="radio" name="o3" value="2"><span class="lvl lvl--2">2</span><span>Наличностите се водят в система, но планирането е в Excel.</span></label>
-                <label class="dma-opt"><input type="radio" name="o3" value="3"><span class="lvl lvl--3">3</span><span>Нуждите от материали се изчисляват от системата по поръчки и производствен план.</span></label>
-                <label class="dma-opt"><input type="radio" name="o3" value="4"><span class="lvl lvl--4">4</span><span>Запасите и сроковете на доставчиците се оптимизират по данни и сценарии.</span></label>
+                <label class="dma-opt"><input type="radio" name="t3" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Сървър в офиса, без ясна поддръжка и резервни копия.</span><span data-l="en" lang="en">A server in the office, with no clear support or backups.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t3" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Част от услугите са в облака, без обща политика.</span><span data-l="en" lang="en">Some services are in the cloud, with no overall policy.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t3" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Ясно е кое е в облака и кое локално; има договорена поддръжка и резервни копия.</span><span data-l="en" lang="en">It is clear what runs in the cloud and what on-premises; support and backups are contracted.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t3" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Инфраструктурата се наблюдава и мащабира, а разходите се следят по услуга.</span><span data-l="en" lang="en">Infrastructure is monitored and scaled, and costs are tracked per service.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>O4 · Проследяване на пратките</legend>
+              <legend>T4 · <span data-l="bg">Киберсигурност: технически мерки</span><span data-l="en" lang="en">Cybersecurity: technical measures</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="o4" value="1"><span class="lvl lvl--1">1</span><span>Статусът на пратката се научава по телефона от спедитора.</span></label>
-                <label class="dma-opt"><input type="radio" name="o4" value="2"><span class="lvl lvl--2">2</span><span>Статусът се следи поотделно на портала на всеки спедитор.</span></label>
-                <label class="dma-opt"><input type="radio" name="o4" value="3"><span class="lvl lvl--3">3</span><span>Статусът на пратките се вижда в нашата система и се споделя с клиента.</span></label>
-                <label class="dma-opt"><input type="radio" name="o4" value="4"><span class="lvl lvl--4">4</span><span>Закъсненията се предвиждат и клиентът се уведомява автоматично.</span></label>
+                <label class="dma-opt"><input type="radio" name="t4" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Антивирусна програма и пароли, без други мерки.</span><span data-l="en" lang="en">Antivirus and passwords, nothing more.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t4" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Част от мерките са въведени (например резервни копия), но не системно.</span><span data-l="en" lang="en">Some measures are in place (for example backups), but not systematically.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t4" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Въведени са многофакторна автентикация, редовни резервни копия, актуализации и обучение на служителите.</span><span data-l="en" lang="en">Multi-factor authentication, regular backups, updates and staff training are in place.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="t4" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Мерките се проверяват редовно, например с тест за проникване и тест за възстановяване.</span><span data-l="en" lang="en">Measures are tested regularly, for example with a penetration test and a restore test.</span></span></label>
               </div>
             </fieldset>
           </fieldset>
 
-          <fieldset class="dma-dim" id="dim-ops">
-            <legend><span class="t-label t-label--accent">Измерение 4 от 8</span><span class="t-h3">Производство и операции</span></legend>
-            <p class="t-body">Знаем ли в рамките на смяната какво е произведено, бракувано и спряло?</p>
-            <div class="dma-lenses">
-              <div class="field field--inline">
-                <label for="m-ops">Управление: Колко целенасочено се управлява измерението?</label>
-                <select class="select input" id="m-ops" name="m-ops">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Никой не отговаря за него.</option><option value="2">2 · Има отговорник, но без цели и бюджет.</option><option value="3">3 · Има отговорник, цели и бюджет; напредъкът се преглежда редовно.</option><option value="4">4 · Управлява се с показатели и се коригира поне веднъж на тримесечие.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="u-ops">Разпространение: Колко широко се използва в ежедневната работа?</label>
-                <select class="select input" id="u-ops" name="u-ops">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Само отделни хора.</option><option value="2">2 · Един отдел или една площадка.</option><option value="3">3 · Повечето засегнати отдели.</option><option value="4">4 · Навсякъде, включително с клиенти и доставчици.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="t-ops">Целево ниво за това измерение (според стратегията)</label>
-                <select class="select input" id="t-ops" name="t-ops">
-                  
-                  <option value="1">1 · Ръчно и епизодично</option><option value="2">2 · Цифрови острови</option><option value="3" selected>3 · Интегрирано между функциите</option><option value="4">4 · Управлявано с данни и непрекъснато подобрявано</option>
-                </select>
-              </div>
-            </div>
+          <fieldset class="dma-dim" id="area-governance">
+            <legend><span class="t-label t-label--accent"><span data-l="bg">Област 4 от 4</span><span data-l="en" lang="en">Area 4 of 4</span></span><span class="t-h3"><span data-l="bg">Управление</span><span data-l="en" lang="en">Governance</span></span></legend>
+            <p class="t-body"><span data-l="bg">Цели, собственост, умения, сигурност и инвестиции.</span><span data-l="en" lang="en">Goals, ownership, skills, security and investment.</span></p>
             <fieldset class="dma-crit">
-              <legend>P1 · Планиране на производството</legend>
+              <legend>G1 · <span data-l="bg">Цели и пътна карта</span><span data-l="en" lang="en">Goals and roadmap</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="p1" value="1"><span class="lvl lvl--1">1</span><span>Планът е на дъска или в главата на началник-цеха.</span></label>
-                <label class="dma-opt"><input type="radio" name="p1" value="2"><span class="lvl lvl--2">2</span><span>Планът е в Excel и се обновява ръчно.</span></label>
-                <label class="dma-opt"><input type="radio" name="p1" value="3"><span class="lvl lvl--3">3</span><span>Планът се прави в система, свързана с поръчките и наличностите.</span></label>
-                <label class="dma-opt"><input type="radio" name="p1" value="4"><span class="lvl lvl--4">4</span><span>Планът се преизчислява при промяна и показва ефекта върху сроковете към клиента.</span></label>
+                <label class="dma-opt"><input type="radio" name="g1" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Няма писмени цели за цифровизация; покупките са реакция на проблем или оферта.</span><span data-l="en" lang="en">No written digitalisation goals; purchases react to a problem or an offer.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g1" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Има списък с проекти по отдели, но без връзка с бизнес целите.</span><span data-l="en" lang="en">A list of projects by department, not linked to business goals.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g1" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">3–5 цифрови цели са изведени от стратегията и изискванията на ключовите клиенти; има пътна карта за 12 месеца с отговорници и срокове.</span><span data-l="en" lang="en">3–5 digital goals are derived from the strategy and key customers' requirements; there is a 12-month roadmap with owners and deadlines.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g1" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Целите и пътната карта се преглеждат поне веднъж на тримесечие спрямо измерени резултати и се коригират.</span><span data-l="en" lang="en">Goals and roadmap are reviewed at least quarterly against measured results and adjusted.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>P2 · Отчитане на производството</legend>
+              <legend>G2 · <span data-l="bg">Собственост и умения</span><span data-l="en" lang="en">Ownership and skills</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="p2" value="1"><span class="lvl lvl--1">1</span><span>Произведеното се отчита на хартия в края на смяната.</span></label>
-                <label class="dma-opt"><input type="radio" name="p2" value="2"><span class="lvl lvl--2">2</span><span>Данните се въвеждат ръчно в таблица или система след смяната.</span></label>
-                <label class="dma-opt"><input type="radio" name="p2" value="3"><span class="lvl lvl--3">3</span><span>Количество, брак и престои се записват в момента, на работното място.</span></label>
-                <label class="dma-opt"><input type="radio" name="p2" value="4"><span class="lvl lvl--4">4</span><span>Данни от машините постъпват автоматично и се използват за анализ на ефективността (например OEE).</span></label>
+                <label class="dma-opt"><input type="radio" name="g2" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Никой не отговаря за процес или данни от край до край; цифровизацията е „работа на ИТ“.</span><span data-l="en" lang="en">Nobody owns a process or data end to end; digitalisation is "IT's job".</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g2" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Отговорността е по отдели; проблемите между отделите остават без собственик.</span><span data-l="en" lang="en">Responsibility sits with departments; problems between departments have no owner.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g2" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Всеки основен процес и набор от основни данни има собственик; има вътрешен ръководител на цифровите проекти с отделено време.</span><span data-l="en" lang="en">Every core process and master data set has an owner; there is an internal lead for digital projects with time set aside.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g2" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Има план за умения по роли; собствениците управляват процесите с показатели и сами инициират подобрения.</span><span data-l="en" lang="en">There is a skills plan by role; owners manage their processes with indicators and initiate improvements themselves.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>P3 · Качество и проследимост на партидите</legend>
+              <legend>G3 · <span data-l="bg">Сигурност, съответствие и изисквания на клиентите</span><span data-l="en" lang="en">Security, compliance and customer requirements</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="p3" value="1"><span class="lvl lvl--1">1</span><span>Качеството се контролира визуално; записите са на хартия.</span></label>
-                <label class="dma-opt"><input type="radio" name="p3" value="2"><span class="lvl lvl--2">2</span><span>Резултатите от контрола са в таблици, без връзка с партидата.</span></label>
-                <label class="dma-opt"><input type="radio" name="p3" value="3"><span class="lvl lvl--3">3</span><span>Всяка партида се проследява в системата от суровината до клиента.</span></label>
-                <label class="dma-opt"><input type="radio" name="p3" value="4"><span class="lvl lvl--4">4</span><span>Данните за качеството се анализират статистически, за да се предотвратяват дефекти.</span></label>
+                <label class="dma-opt"><input type="radio" name="g3" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Не знаем дали NIS2 или изискванията на клиентите ни засягат.</span><span data-l="en" lang="en">We do not know whether NIS2 or our customers' requirements apply to us.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g3" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Отговаряме на въпросници за сигурност, когато ги получим, без доказателства.</span><span data-l="en" lang="en">We answer security questionnaires when they arrive, without evidence.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g3" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Имаме описани политики, план за възстановяване и доказателства, които можем да покажем на клиент или одитор.</span><span data-l="en" lang="en">We have documented policies, a recovery plan and evidence we can show a customer or auditor.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g3" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Сигурността е част от управлението на риска, отчита се пред ръководството и се подобрява след всеки инцидент или тест.</span><span data-l="en" lang="en">Security is part of risk management, reported to management, and improved after every incident or test.</span></span></label>
               </div>
             </fieldset>
             <fieldset class="dma-crit">
-              <legend>P4 · Поддръжка на оборудването</legend>
+              <legend>G4 · <span data-l="bg">Инвестиции и ползи</span><span data-l="en" lang="en">Investment and benefits</span></legend>
               <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="p4" value="1"><span class="lvl lvl--1">1</span><span>Ремонтираме, когато нещо се повреди.</span></label>
-                <label class="dma-opt"><input type="radio" name="p4" value="2"><span class="lvl lvl--2">2</span><span>Има график за профилактика в таблица.</span></label>
-                <label class="dma-opt"><input type="radio" name="p4" value="3"><span class="lvl lvl--3">3</span><span>Поддръжката се планира и отчита в система с история по машина.</span></label>
-                <label class="dma-opt"><input type="radio" name="p4" value="4"><span class="lvl lvl--4">4</span><span>Поддръжката се планира по данни за състоянието на машините.</span></label>
-              </div>
-            </fieldset>
-          </fieldset>
-
-          <fieldset class="dma-dim" id="dim-data">
-            <legend><span class="t-label t-label--accent">Измерение 5 от 8</span><span class="t-h3">Данни и технологична основа</span></legend>
-            <p class="t-body">Има ли един източник на истината за артикули, клиенти и цени?</p>
-            <div class="dma-lenses">
-              <div class="field field--inline">
-                <label for="m-data">Управление: Колко целенасочено се управлява измерението?</label>
-                <select class="select input" id="m-data" name="m-data">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Никой не отговаря за него.</option><option value="2">2 · Има отговорник, но без цели и бюджет.</option><option value="3">3 · Има отговорник, цели и бюджет; напредъкът се преглежда редовно.</option><option value="4">4 · Управлява се с показатели и се коригира поне веднъж на тримесечие.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="u-data">Разпространение: Колко широко се използва в ежедневната работа?</label>
-                <select class="select input" id="u-data" name="u-data">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Само отделни хора.</option><option value="2">2 · Един отдел или една площадка.</option><option value="3">3 · Повечето засегнати отдели.</option><option value="4">4 · Навсякъде, включително с клиенти и доставчици.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="t-data">Целево ниво за това измерение (според стратегията)</label>
-                <select class="select input" id="t-data" name="t-data">
-                  
-                  <option value="1">1 · Ръчно и епизодично</option><option value="2">2 · Цифрови острови</option><option value="3" selected>3 · Интегрирано между функциите</option><option value="4">4 · Управлявано с данни и непрекъснато подобрявано</option>
-                </select>
-              </div>
-            </div>
-            <fieldset class="dma-crit">
-              <legend>D1 · Основни данни (номенклатури)</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="d1" value="1"><span class="lvl lvl--1">1</span><span>Артикули, клиенти и доставчици се повтарят в различни файлове с различни кодове.</span></label>
-                <label class="dma-opt"><input type="radio" name="d1" value="2"><span class="lvl lvl--2">2</span><span>Има основен регистър в ERP, но с дубликати и непълни полета.</span></label>
-                <label class="dma-opt"><input type="radio" name="d1" value="3"><span class="lvl lvl--3">3</span><span>Има един източник на основни данни и правила кой ги създава и поддържа.</span></label>
-                <label class="dma-opt"><input type="radio" name="d1" value="4"><span class="lvl lvl--4">4</span><span>Качеството на основните данни се измерва и има отговорник с отделено време.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>D2 · Свързаност на системите</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="d2" value="1"><span class="lvl lvl--1">1</span><span>Системите не са свързани; данните се пренасят ръчно.</span></label>
-                <label class="dma-opt"><input type="radio" name="d2" value="2"><span class="lvl lvl--2">2</span><span>Данните се прехвърлят с експорт и импорт на файлове.</span></label>
-                <label class="dma-opt"><input type="radio" name="d2" value="3"><span class="lvl lvl--3">3</span><span>Основните системи (ERP, CRM, склад, производство) обменят данни автоматично.</span></label>
-                <label class="dma-opt"><input type="radio" name="d2" value="4"><span class="lvl lvl--4">4</span><span>Новите приложения се свързват по стандартен начин (API), без ръчна намеса.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>D3 · Справки и анализ</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="d3" value="1"><span class="lvl lvl--1">1</span><span>Справките се правят ръчно в Excel при нужда.</span></label>
-                <label class="dma-opt"><input type="radio" name="d3" value="2"><span class="lvl lvl--2">2</span><span>Има стандартни справки, но цифрите се различават между отделите.</span></label>
-                <label class="dma-opt"><input type="radio" name="d3" value="3"><span class="lvl lvl--3">3</span><span>Ключовите показатели се виждат на общо табло от един източник на данни.</span></label>
-                <label class="dma-opt"><input type="radio" name="d3" value="4"><span class="lvl lvl--4">4</span><span>Анализът на данни, включително прогнози, е част от редовните решения.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>D4 · Инфраструктура и облак</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="d4" value="1"><span class="lvl lvl--1">1</span><span>Сървър в офиса, без ясна поддръжка и резервни копия.</span></label>
-                <label class="dma-opt"><input type="radio" name="d4" value="2"><span class="lvl lvl--2">2</span><span>Част от услугите са в облака, без обща политика.</span></label>
-                <label class="dma-opt"><input type="radio" name="d4" value="3"><span class="lvl lvl--3">3</span><span>Ясно е кое е в облака и кое локално, с договорена поддръжка и резервни копия.</span></label>
-                <label class="dma-opt"><input type="radio" name="d4" value="4"><span class="lvl lvl--4">4</span><span>Инфраструктурата се наблюдава и мащабира, а разходите се следят по услуга.</span></label>
-              </div>
-            </fieldset>
-          </fieldset>
-
-          <fieldset class="dma-dim" id="dim-people">
-            <legend><span class="t-label t-label--accent">Измерение 6 от 8</span><span class="t-h3">Хора и организация</span></legend>
-            <p class="t-body">Има ли собственик за всеки основен процес и време за промяната?</p>
-            <div class="dma-lenses">
-              <div class="field field--inline">
-                <label for="m-people">Управление: Колко целенасочено се управлява измерението?</label>
-                <select class="select input" id="m-people" name="m-people">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Никой не отговаря за него.</option><option value="2">2 · Има отговорник, но без цели и бюджет.</option><option value="3">3 · Има отговорник, цели и бюджет; напредъкът се преглежда редовно.</option><option value="4">4 · Управлява се с показатели и се коригира поне веднъж на тримесечие.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="u-people">Разпространение: Колко широко се използва в ежедневната работа?</label>
-                <select class="select input" id="u-people" name="u-people">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Само отделни хора.</option><option value="2">2 · Един отдел или една площадка.</option><option value="3">3 · Повечето засегнати отдели.</option><option value="4">4 · Навсякъде, включително с клиенти и доставчици.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="t-people">Целево ниво за това измерение (според стратегията)</label>
-                <select class="select input" id="t-people" name="t-people">
-                  
-                  <option value="1">1 · Ръчно и епизодично</option><option value="2">2 · Цифрови острови</option><option value="3" selected>3 · Интегрирано между функциите</option><option value="4">4 · Управлявано с данни и непрекъснато подобрявано</option>
-                </select>
-              </div>
-            </div>
-            <fieldset class="dma-crit">
-              <legend>H1 · Цифрови умения</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="h1" value="1"><span class="lvl lvl--1">1</span><span>Уменията зависят от отделни хора; обучения няма.</span></label>
-                <label class="dma-opt"><input type="radio" name="h1" value="2"><span class="lvl lvl--2">2</span><span>Обучения има само при внедряване на нова система.</span></label>
-                <label class="dma-opt"><input type="radio" name="h1" value="3"><span class="lvl lvl--3">3</span><span>Има план за умения по роли и редовни обучения.</span></label>
-                <label class="dma-opt"><input type="radio" name="h1" value="4"><span class="lvl lvl--4">4</span><span>Уменията се оценяват, а ключовите потребители обучават колегите си.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>H2 · Собственост върху процесите и данните</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="h2" value="1"><span class="lvl lvl--1">1</span><span>Никой не отговаря за процес от край до край.</span></label>
-                <label class="dma-opt"><input type="radio" name="h2" value="2"><span class="lvl lvl--2">2</span><span>Отговорността е по отдели; проблемите между отделите остават без собственик.</span></label>
-                <label class="dma-opt"><input type="radio" name="h2" value="3"><span class="lvl lvl--3">3</span><span>Всеки основен процес и всеки набор основни данни има посочен собственик.</span></label>
-                <label class="dma-opt"><input type="radio" name="h2" value="4"><span class="lvl lvl--4">4</span><span>Собствениците управляват процесите с показатели и сами инициират подобрения.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>H3 · Капацитет за промяна</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="h3" value="1"><span class="lvl lvl--1">1</span><span>Няма вътрешен човек, който да води цифрови проекти.</span></label>
-                <label class="dma-opt"><input type="radio" name="h3" value="2"><span class="lvl lvl--2">2</span><span>Проектите се водят от доставчика на софтуера.</span></label>
-                <label class="dma-opt"><input type="radio" name="h3" value="3"><span class="lvl lvl--3">3</span><span>Има вътрешен ръководител на проекти или ИТ отговорник с отделено време.</span></label>
-                <label class="dma-opt"><input type="radio" name="h3" value="4"><span class="lvl lvl--4">4</span><span>Има екип, който води промени последователно и измерва ефекта.</span></label>
-              </div>
-            </fieldset>
-          </fieldset>
-
-          <fieldset class="dma-dim" id="dim-risk">
-            <legend><span class="t-label t-label--accent">Измерение 7 от 8</span><span class="t-h3">Риск, сигурност и съответствие</span></legend>
-            <p class="t-body">Можем ли да покажем на клиент или одитор доказателства за мерките си за сигурност?</p>
-            <div class="dma-lenses">
-              <div class="field field--inline">
-                <label for="m-risk">Управление: Колко целенасочено се управлява измерението?</label>
-                <select class="select input" id="m-risk" name="m-risk">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Никой не отговаря за него.</option><option value="2">2 · Има отговорник, но без цели и бюджет.</option><option value="3">3 · Има отговорник, цели и бюджет; напредъкът се преглежда редовно.</option><option value="4">4 · Управлява се с показатели и се коригира поне веднъж на тримесечие.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="u-risk">Разпространение: Колко широко се използва в ежедневната работа?</label>
-                <select class="select input" id="u-risk" name="u-risk">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Само отделни хора.</option><option value="2">2 · Един отдел или една площадка.</option><option value="3">3 · Повечето засегнати отдели.</option><option value="4">4 · Навсякъде, включително с клиенти и доставчици.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="t-risk">Целево ниво за това измерение (според стратегията)</label>
-                <select class="select input" id="t-risk" name="t-risk">
-                  
-                  <option value="1">1 · Ръчно и епизодично</option><option value="2">2 · Цифрови острови</option><option value="3" selected>3 · Интегрирано между функциите</option><option value="4">4 · Управлявано с данни и непрекъснато подобрявано</option>
-                </select>
-              </div>
-            </div>
-            <fieldset class="dma-crit">
-              <legend>R1 · Основни мерки за киберсигурност</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="r1" value="1"><span class="lvl lvl--1">1</span><span>Антивирусна програма и пароли, без други мерки.</span></label>
-                <label class="dma-opt"><input type="radio" name="r1" value="2"><span class="lvl lvl--2">2</span><span>Част от мерките са въведени (например резервни копия), но не системно.</span></label>
-                <label class="dma-opt"><input type="radio" name="r1" value="3"><span class="lvl lvl--3">3</span><span>Въведени са многофакторна автентикация, редовни резервни копия, актуализации и обучение на служителите.</span></label>
-                <label class="dma-opt"><input type="radio" name="r1" value="4"><span class="lvl lvl--4">4</span><span>Мерките се проверяват редовно, например с тест за проникване и тест за възстановяване.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>R2 · Изисквания на клиенти и регулатори</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="r2" value="1"><span class="lvl lvl--1">1</span><span>Не знаем дали NIS2 или изискванията на клиентите ни засягат.</span></label>
-                <label class="dma-opt"><input type="radio" name="r2" value="2"><span class="lvl lvl--2">2</span><span>Отговаряме на въпросници за сигурност, когато ги получим, без доказателства.</span></label>
-                <label class="dma-opt"><input type="radio" name="r2" value="3"><span class="lvl lvl--3">3</span><span>Имаме описани политики и доказателства, които можем да покажем на клиент или одитор.</span></label>
-                <label class="dma-opt"><input type="radio" name="r2" value="4"><span class="lvl lvl--4">4</span><span>Сигурността е част от управлението на риска и се отчита пред ръководството.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>R3 · Непрекъснатост на дейността</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="r3" value="1"><span class="lvl lvl--1">1</span><span>Няма план какво правим, ако системите спрат.</span></label>
-                <label class="dma-opt"><input type="radio" name="r3" value="2"><span class="lvl lvl--2">2</span><span>Знаем кои системи са критични, но планът не е тестван.</span></label>
-                <label class="dma-opt"><input type="radio" name="r3" value="3"><span class="lvl lvl--3">3</span><span>Има план за възстановяване с цели за време и загуба на данни, тестван поне веднъж годишно.</span></label>
-                <label class="dma-opt"><input type="radio" name="r3" value="4"><span class="lvl lvl--4">4</span><span>Планът се подобрява след всеки инцидент или тест.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>R4 · Достъп и лични данни</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="r4" value="1"><span class="lvl lvl--1">1</span><span>Достъпът е общ; акаунтите на напуснали служители остават активни.</span></label>
-                <label class="dma-opt"><input type="radio" name="r4" value="2"><span class="lvl lvl--2">2</span><span>Достъпът се дава при поискване, без периодичен преглед.</span></label>
-                <label class="dma-opt"><input type="radio" name="r4" value="3"><span class="lvl lvl--3">3</span><span>Правата са по роли и се преглеждат периодично; обработката на лични данни е описана.</span></label>
-                <label class="dma-opt"><input type="radio" name="r4" value="4"><span class="lvl lvl--4">4</span><span>Достъпът се наблюдава и необичайните действия се откриват автоматично.</span></label>
-              </div>
-            </fieldset>
-          </fieldset>
-
-          <fieldset class="dma-dim" id="dim-value">
-            <legend><span class="t-label t-label--accent">Измерение 8 от 8</span><span class="t-h3">Стойност и инвестиции</span></legend>
-            <p class="t-body">Знаем ли какво ни носи всяка цифрова инвестиция?</p>
-            <div class="dma-lenses">
-              <div class="field field--inline">
-                <label for="m-value">Управление: Колко целенасочено се управлява измерението?</label>
-                <select class="select input" id="m-value" name="m-value">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Никой не отговаря за него.</option><option value="2">2 · Има отговорник, но без цели и бюджет.</option><option value="3">3 · Има отговорник, цели и бюджет; напредъкът се преглежда редовно.</option><option value="4">4 · Управлява се с показатели и се коригира поне веднъж на тримесечие.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="u-value">Разпространение: Колко широко се използва в ежедневната работа?</label>
-                <select class="select input" id="u-value" name="u-value">
-                  <option value="">Изберете</option>
-                  <option value="1">1 · Само отделни хора.</option><option value="2">2 · Един отдел или една площадка.</option><option value="3">3 · Повечето засегнати отдели.</option><option value="4">4 · Навсякъде, включително с клиенти и доставчици.</option>
-                </select>
-              </div>
-              <div class="field field--inline">
-                <label for="t-value">Целево ниво за това измерение (според стратегията)</label>
-                <select class="select input" id="t-value" name="t-value">
-                  
-                  <option value="1">1 · Ръчно и епизодично</option><option value="2">2 · Цифрови острови</option><option value="3" selected>3 · Интегрирано между функциите</option><option value="4">4 · Управлявано с данни и непрекъснато подобрявано</option>
-                </select>
-              </div>
-            </div>
-            <fieldset class="dma-crit">
-              <legend>V1 · Бизнес обосновка</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="v1" value="1"><span class="lvl lvl--1">1</span><span>Покупките се правят без оценка на ползата.</span></label>
-                <label class="dma-opt"><input type="radio" name="v1" value="2"><span class="lvl lvl--2">2</span><span>Оценява се цената, но не и очакваната полза.</span></label>
-                <label class="dma-opt"><input type="radio" name="v1" value="3"><span class="lvl lvl--3">3</span><span>Всеки проект има очаквана полза в пари или време и показател за проверка.</span></label>
-                <label class="dma-opt"><input type="radio" name="v1" value="4"><span class="lvl lvl--4">4</span><span>Ползите се измерват след внедряването и влияят на следващите решения.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>V2 · Бюджет и финансиране</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="v2" value="1"><span class="lvl lvl--1">1</span><span>Няма бюджет; харчим при нужда.</span></label>
-                <label class="dma-opt"><input type="radio" name="v2" value="2"><span class="lvl lvl--2">2</span><span>Има годишен ИТ бюджет, предимно за поддръжка.</span></label>
-                <label class="dma-opt"><input type="radio" name="v2" value="3"><span class="lvl lvl--3">3</span><span>Има бюджет за развитие, свързан с пътната карта, и проверка за програми за финансиране.</span></label>
-                <label class="dma-opt"><input type="radio" name="v2" value="4"><span class="lvl lvl--4">4</span><span>Инвестициите се управляват като портфейл с приоритети и периодичен преглед.</span></label>
-              </div>
-            </fieldset>
-            <fieldset class="dma-crit">
-              <legend>V3 · Използване на внедреното</legend>
-              <div class="dma-options">
-                <label class="dma-opt"><input type="radio" name="v3" value="1"><span class="lvl lvl--1">1</span><span>Внедрените системи се ползват частично или се заобикалят с Excel.</span></label>
-                <label class="dma-opt"><input type="radio" name="v3" value="2"><span class="lvl lvl--2">2</span><span>Знаем кои модули не се ползват, но нищо не се променя.</span></label>
-                <label class="dma-opt"><input type="radio" name="v3" value="3"><span class="lvl lvl--3">3</span><span>Използването на ключовите функции се следи и причините за заобикаляне се отстраняват.</span></label>
-                <label class="dma-opt"><input type="radio" name="v3" value="4"><span class="lvl lvl--4">4</span><span>Ползите се отчитат редовно, а неизползваните лицензи се прекратяват.</span></label>
+                <label class="dma-opt"><input type="radio" name="g4" value="1"><span class="lvl lvl--1">1</span><span><span data-l="bg">Покупките се правят без оценка на ползата и без бюджет.</span><span data-l="en" lang="en">Purchases are made without assessing the benefit and without a budget.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g4" value="2"><span class="lvl lvl--2">2</span><span><span data-l="bg">Оценява се цената, но не и очакваната полза; ИТ бюджетът е за поддръжка.</span><span data-l="en" lang="en">The cost is assessed, but not the expected benefit; the IT budget is for maintenance.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g4" value="3"><span class="lvl lvl--3">3</span><span><span data-l="bg">Всеки проект има очаквана полза и показател; има бюджет за развитие и проверка за програми за финансиране.</span><span data-l="en" lang="en">Every project has an expected benefit and an indicator; there is a development budget and a check for funding programmes.</span></span></label>
+                <label class="dma-opt"><input type="radio" name="g4" value="4"><span class="lvl lvl--4">4</span><span><span data-l="bg">Ползите се измерват след внедряването и влияят на следващите решения; неизползваното се прекратява.</span><span data-l="en" lang="en">Benefits are measured after go-live and shape the next decisions; what is not used is discontinued.</span></span></label>
               </div>
             </fieldset>
           </fieldset>
           </form>
 
           <section id="rezultat" aria-labelledby="rezultat-h" class="dma-results-wrap">
-            <h2 class="t-h2" id="rezultat-h">Вашият профил</h2>
-            <p class="t-body" id="dma-empty">Отговорете на поне един критерий, за да видите профила.</p>
+            <h2 class="t-h2" id="rezultat-h"><span data-l="bg">Вашият резултат</span><span data-l="en" lang="en">Your result</span></h2>
+            <p class="t-body" id="dma-empty"><span data-l="bg">Отговорете на поне един въпрос, за да видите резултата.</span><span data-l="en" lang="en">Answer at least one question to see your result.</span></p>
             <div id="dma-results" hidden>
-              <div class="table-wrap" role="region" aria-label="Профил по измерения" tabindex="0">
+              <div class="dma-level" id="dma-level" aria-live="polite"></div>
+              <div class="table-wrap" role="region" aria-label="Резултат по области Score by area" tabindex="0">
                 <table class="data-table data-table--stack">
-                  <caption>Средно ниво, най-слаб критерий и двете гледни точки по измерения. Вертикалната линия показва целта.</caption>
-                  <thead><tr><th scope="col">Измерение</th><th scope="col">Профил (1–4)</th><th scope="col" class="t-num">Средно</th><th scope="col">Най-слаб критерий</th><th scope="col" class="t-num">Управл. / разпростр.</th></tr></thead>
+                  <caption><span data-l="bg">Среден резултат и ниво по области. Най-слабият въпрос във всяка област е посочен отделно.</span><span data-l="en" lang="en">Average score and level by area. The weakest question in each area is shown separately.</span></caption>
+                  <thead><tr id="dma-head"></tr></thead>
                   <tbody id="dma-profile"></tbody>
                 </table>
               </div>
-              <h3 class="t-h3">Откъде да започнете</h3>
-              <p class="t-body">Критериите с най-голяма разлика спрямо целта и как изглежда следващото им ниво. Това е отправна точка за разговор, а не препоръка.</p>
+              <h3 class="t-h3"><span data-l="bg">Откъде да започнете</span><span data-l="en" lang="en">Where to start</span></h3>
+              <p class="t-body"><span data-l="bg">Най-слабата област и въпросите в нея с най-ниска оценка. Това е отправна точка за разговор, а не препоръка.</span><span data-l="en" lang="en">The weakest area and its lowest-scoring questions. This is a starting point for discussion, not a recommendation.</span></p>
               <ol class="dma-next" id="dma-next"></ol>
             </div>
           </section>
-          <script type="application/json" id="dma-data">[{"id":"strategy","name":"Стратегия и лидерство","criteria":[{"id":"s1","name":"Цифрови цели, свързани с бизнес решение","levels":["Няма писмени цели за цифровизация; проектите тръгват по инициатива на отделни хора.","Има списък с проекти по отдели, но без връзка с бизнес целите.","3–5 цифрови цели са изведени от бизнес стратегията и имат собственик и срок.","Целите се преглеждат поне веднъж на тримесечие спрямо измерени резултати и се коригират."]},{"id":"s2","name":"Участие на ръководството","levels":["Цифровизацията е „работа на ИТ“ или на външна фирма.","Собственикът одобрява покупките, но не следи изпълнението.","Член на ръководството отговаря за цифровата пътна карта и докладва редовно.","Ръководството взима решения по данни от системите, а не по отделни справки в Excel."]},{"id":"s3","name":"Пътна карта и приоритети","levels":["Няма план; покупките са реакция на проблем или на оферта.","Има план за следващата покупка, но не и последователност на стъпките.","Има пътна карта за 12 месеца с приоритети, зависимости и бюджет.","Пътната карта се обновява поне веднъж годишно спрямо постигнатото и промените на пазара."]},{"id":"s4","name":"Изисквания на ключовите клиенти","levels":["Не знаем какви цифрови изисквания имат клиентите ни в чужбина.","Реагираме, когато клиентът постави изискване.","Изискванията на ключовите клиенти (формати, портали, сигурност) са описани и включени в плана.","Предвиждаме изискванията и ги използваме като предимство в преговорите."]}]},{"id":"customers","name":"Клиенти и пазари","criteria":[{"id":"c1","name":"Данни за клиентите","levels":["Контактите и историята са в имейли и в лични бележки на търговците.","Има CRM или обща таблица, но се попълва непълно.","Всички търговци работят в една CRM система, свързана с офертите и поръчките.","Данните от CRM се използват за прогноза на продажбите и за приоритизиране на клиенти."]},{"id":"c2","name":"Оферти и ценообразуване","levels":["Всяка оферта се прави ръчно в Word или Excel.","Има шаблони, но цените и наличностите се проверяват ръчно.","Офертите се генерират от система с актуални цени, наличности и срокове.","Маржът по оферта се вижда предварително и се анализира кои оферти печелим."]},{"id":"c3","name":"Цифрови канали към чуждестранни клиенти","levels":["Комуникацията е само по имейл и телефон.","Има уебсайт и каталог, но поръчки по електронен път не се приемат.","Ключовите клиенти поръчват или следят поръчките си по електронен път (портал, EDI или B2B магазин).","Цифровите канали носят измерим дял от продажбите и се развиват по данни за поведението на клиентите."]},{"id":"c4","name":"Рекламации и обратна връзка","levels":["Рекламациите се водят на хартия или в имейли.","Рекламациите се записват в таблица, без анализ на причините.","Рекламациите се водят в система, свързана с поръчката и партидата.","Причините за рекламации се анализират редовно и водят до промени в продукта или процеса."]}]},{"id":"o2c","name":"От поръчка до плащане и верига на доставки","criteria":[{"id":"o1","name":"Обработка на поръчки","levels":["Поръчките се въвеждат ръчно от имейл или PDF, често повече от веднъж.","Поръчката се въвежда веднъж в ERP, но потвърждението и документите се правят ръчно.","Поръчката минава от приемането до фактурата в една система без повторно въвеждане.","Времето и грешките в цикъла „поръчка – плащане“ се измерват и намаляват целенасочено."]},{"id":"o2","name":"Експортни документи и фактуриране","levels":["Фактури, CMR и придружителни документи се изготвят ръчно в Excel или Word.","Фактурите се издават от системата, но експортните документи се правят отделно.","Фактури и експортни документи се генерират от една система и се изпращат по електронен път.","Документите се обменят електронно с клиенти, спедитори и банки, с автоматични проверки."]},{"id":"o3","name":"Снабдяване и запаси","levels":["Поръчките към доставчици се правят по опит и по наличност „на око“.","Наличностите се водят в система, но планирането е в Excel.","Нуждите от материали се изчисляват от системата по поръчки и производствен план.","Запасите и сроковете на доставчиците се оптимизират по данни и сценарии."]},{"id":"o4","name":"Проследяване на пратките","levels":["Статусът на пратката се научава по телефона от спедитора.","Статусът се следи поотделно на портала на всеки спедитор.","Статусът на пратките се вижда в нашата система и се споделя с клиента.","Закъсненията се предвиждат и клиентът се уведомява автоматично."]}]},{"id":"ops","name":"Производство и операции","criteria":[{"id":"p1","name":"Планиране на производството","levels":["Планът е на дъска или в главата на началник-цеха.","Планът е в Excel и се обновява ръчно.","Планът се прави в система, свързана с поръчките и наличностите.","Планът се преизчислява при промяна и показва ефекта върху сроковете към клиента."]},{"id":"p2","name":"Отчитане на производството","levels":["Произведеното се отчита на хартия в края на смяната.","Данните се въвеждат ръчно в таблица или система след смяната.","Количество, брак и престои се записват в момента, на работното място.","Данни от машините постъпват автоматично и се използват за анализ на ефективността (например OEE)."]},{"id":"p3","name":"Качество и проследимост на партидите","levels":["Качеството се контролира визуално; записите са на хартия.","Резултатите от контрола са в таблици, без връзка с партидата.","Всяка партида се проследява в системата от суровината до клиента.","Данните за качеството се анализират статистически, за да се предотвратяват дефекти."]},{"id":"p4","name":"Поддръжка на оборудването","levels":["Ремонтираме, когато нещо се повреди.","Има график за профилактика в таблица.","Поддръжката се планира и отчита в система с история по машина.","Поддръжката се планира по данни за състоянието на машините."]}]},{"id":"data","name":"Данни и технологична основа","criteria":[{"id":"d1","name":"Основни данни (номенклатури)","levels":["Артикули, клиенти и доставчици се повтарят в различни файлове с различни кодове.","Има основен регистър в ERP, но с дубликати и непълни полета.","Има един източник на основни данни и правила кой ги създава и поддържа.","Качеството на основните данни се измерва и има отговорник с отделено време."]},{"id":"d2","name":"Свързаност на системите","levels":["Системите не са свързани; данните се пренасят ръчно.","Данните се прехвърлят с експорт и импорт на файлове.","Основните системи (ERP, CRM, склад, производство) обменят данни автоматично.","Новите приложения се свързват по стандартен начин (API), без ръчна намеса."]},{"id":"d3","name":"Справки и анализ","levels":["Справките се правят ръчно в Excel при нужда.","Има стандартни справки, но цифрите се различават между отделите.","Ключовите показатели се виждат на общо табло от един източник на данни.","Анализът на данни, включително прогнози, е част от редовните решения."]},{"id":"d4","name":"Инфраструктура и облак","levels":["Сървър в офиса, без ясна поддръжка и резервни копия.","Част от услугите са в облака, без обща политика.","Ясно е кое е в облака и кое локално, с договорена поддръжка и резервни копия.","Инфраструктурата се наблюдава и мащабира, а разходите се следят по услуга."]}]},{"id":"people","name":"Хора и организация","criteria":[{"id":"h1","name":"Цифрови умения","levels":["Уменията зависят от отделни хора; обучения няма.","Обучения има само при внедряване на нова система.","Има план за умения по роли и редовни обучения.","Уменията се оценяват, а ключовите потребители обучават колегите си."]},{"id":"h2","name":"Собственост върху процесите и данните","levels":["Никой не отговаря за процес от край до край.","Отговорността е по отдели; проблемите между отделите остават без собственик.","Всеки основен процес и всеки набор основни данни има посочен собственик.","Собствениците управляват процесите с показатели и сами инициират подобрения."]},{"id":"h3","name":"Капацитет за промяна","levels":["Няма вътрешен човек, който да води цифрови проекти.","Проектите се водят от доставчика на софтуера.","Има вътрешен ръководител на проекти или ИТ отговорник с отделено време.","Има екип, който води промени последователно и измерва ефекта."]}]},{"id":"risk","name":"Риск, сигурност и съответствие","criteria":[{"id":"r1","name":"Основни мерки за киберсигурност","levels":["Антивирусна програма и пароли, без други мерки.","Част от мерките са въведени (например резервни копия), но не системно.","Въведени са многофакторна автентикация, редовни резервни копия, актуализации и обучение на служителите.","Мерките се проверяват редовно, например с тест за проникване и тест за възстановяване."]},{"id":"r2","name":"Изисквания на клиенти и регулатори","levels":["Не знаем дали NIS2 или изискванията на клиентите ни засягат.","Отговаряме на въпросници за сигурност, когато ги получим, без доказателства.","Имаме описани политики и доказателства, които можем да покажем на клиент или одитор.","Сигурността е част от управлението на риска и се отчита пред ръководството."]},{"id":"r3","name":"Непрекъснатост на дейността","levels":["Няма план какво правим, ако системите спрат.","Знаем кои системи са критични, но планът не е тестван.","Има план за възстановяване с цели за време и загуба на данни, тестван поне веднъж годишно.","Планът се подобрява след всеки инцидент или тест."]},{"id":"r4","name":"Достъп и лични данни","levels":["Достъпът е общ; акаунтите на напуснали служители остават активни.","Достъпът се дава при поискване, без периодичен преглед.","Правата са по роли и се преглеждат периодично; обработката на лични данни е описана.","Достъпът се наблюдава и необичайните действия се откриват автоматично."]}]},{"id":"value","name":"Стойност и инвестиции","criteria":[{"id":"v1","name":"Бизнес обосновка","levels":["Покупките се правят без оценка на ползата.","Оценява се цената, но не и очакваната полза.","Всеки проект има очаквана полза в пари или време и показател за проверка.","Ползите се измерват след внедряването и влияят на следващите решения."]},{"id":"v2","name":"Бюджет и финансиране","levels":["Няма бюджет; харчим при нужда.","Има годишен ИТ бюджет, предимно за поддръжка.","Има бюджет за развитие, свързан с пътната карта, и проверка за програми за финансиране.","Инвестициите се управляват като портфейл с приоритети и периодичен преглед."]},{"id":"v3","name":"Използване на внедреното","levels":["Внедрените системи се ползват частично или се заобикалят с Excel.","Знаем кои модули не се ползват, но нищо не се променя.","Използването на ключовите функции се следи и причините за заобикаляне се отстраняват.","Ползите се отчитат редовно, а неизползваните лицензи се прекратяват."]}]}]</script>
+          <script type="application/json" id="dma-data">{"levels":[{"n":1,"name":{"bg":"Първоначално","en":"Initial"}},{"n":2,"name":{"bg":"Базово","en":"Basic"}},{"n":3,"name":{"bg":"Интегрирано","en":"Integrated"}},{"n":4,"name":{"bg":"Управлявано от данни","en":"Data-driven"}}],"areas":[{"id":"processes","name":{"bg":"Процеси","en":"Processes"},"questions":[{"id":"p1","name":{"bg":"От запитване до плащане","en":"From enquiry to payment"},"levels":{"bg":["Поръчките и експортните документи (фактури, CMR) се въвеждат и изготвят ръчно, често повече от веднъж.","Поръчката се въвежда веднъж в система, но потвърждението и експортните документи се правят ръчно.","Поръчката минава от приемането до фактурата в една система без повторно въвеждане, а документите се генерират от системата.","Времето и грешките от поръчка до плащане се измерват и намаляват целенасочено; документите се обменят електронно с клиенти, спедитори и банки."],"en":["Orders and export documents (invoices, CMRs) are keyed in and prepared by hand, often more than once.","The order is entered once in a system, but confirmations and export documents are made by hand.","The order runs from intake to invoice in one system without re-keying, and documents are generated by the system.","Time and errors from order to payment are measured and deliberately reduced; documents are exchanged electronically with customers, forwarders and banks."]}},{"id":"p2","name":{"bg":"Производство: планиране и отчитане","en":"Production: planning and reporting"},"levels":{"bg":["Планът е на дъска или в главата на началник-цеха; произведеното се отчита на хартия в края на смяната.","Планът е в Excel; данните за производството се въвеждат ръчно след смяната.","Планът се прави в система, свързана с поръчките и наличностите; количество, брак и престои се записват на работното място в момента.","Планът се преизчислява при промяна; данни от машините постъпват автоматично и се използват за анализ на ефективността."],"en":["The plan is on a whiteboard or in the shift supervisor's head; output is recorded on paper at the end of the shift.","The plan is in Excel; production data is entered by hand after the shift.","The plan is made in a system linked to orders and stock; quantity, scrap and downtime are recorded at the workstation as they happen.","The plan recalculates on change; machine data flows in automatically and is used to analyse effectiveness."]}},{"id":"p3","name":{"bg":"Снабдяване, запаси и доставки","en":"Purchasing, inventory and shipments"},"levels":{"bg":["Поръчките към доставчици се правят по опит; статусът на пратките се научава по телефона.","Наличностите са в система, но планирането е в Excel; статусът на пратките се следи на портала на всеки спедитор.","Нуждите от материали се изчисляват от системата; статусът на пратките се вижда в нашата система и се споделя с клиента.","Запасите и сроковете на доставчиците се оптимизират по данни; закъсненията се предвиждат и клиентът се уведомява автоматично."],"en":["Supplier orders are placed from experience; shipment status comes from a phone call.","Stock is kept in a system, but planning is done in Excel; shipment status is checked on each forwarder's portal.","Material needs are calculated by the system; shipment status is visible in our own system and shared with the customer.","Stock and supplier lead times are optimised with data; delays are predicted and the customer is notified automatically."]}},{"id":"p4","name":{"bg":"Качество, проследимост и рекламации","en":"Quality, traceability and complaints"},"levels":{"bg":["Качеството се контролира визуално; записите и рекламациите са на хартия или в имейли.","Резултатите от контрола и рекламациите са в таблици, без връзка с партидата.","Всяка партида се проследява в системата от суровината до клиента; рекламациите се водят в система, свързана с поръчката.","Данните за качеството и причините за рекламации се анализират редовно и водят до промени в продукта или процеса."],"en":["Quality is checked visually; records and complaints are on paper or in emails.","Inspection results and complaints are in spreadsheets, not linked to the batch.","Every batch is traced in the system from raw material to customer; complaints are logged in a system linked to the order.","Quality data and the causes of complaints are analysed regularly and lead to product or process changes."]}}]},{"id":"data","name":{"bg":"Данни","en":"Data"},"questions":[{"id":"d1","name":{"bg":"Основни данни (артикули, клиенти, доставчици)","en":"Master data (items, customers, suppliers)"},"levels":{"bg":["Артикулите, клиентите и доставчиците се повтарят в различни файлове с различни кодове.","Има основен регистър в системата, но с дубликати и непълни полета.","Има един източник на основни данни и правила кой ги създава и поддържа.","Качеството на основните данни се измерва, а отговорникът има отделено време за него."],"en":["Items, customers and suppliers are repeated across files with different codes.","There is a master register in the system, but with duplicates and incomplete fields.","There is one source of master data and rules for who creates and maintains it.","Master data quality is measured, and the owner has time set aside for it."]}},{"id":"d2","name":{"bg":"Свързаност и обмен на данни","en":"Connectivity and data exchange"},"levels":{"bg":["Системите не са свързани; данните се пренасят ръчно, предимно през Excel.","Данните се прехвърлят чрез експорт и импорт на файлове.","Основните системи (финанси, продажби, склад, производство) обменят данни автоматично.","Новите приложения се свързват по стандартен начин (API), без ръчна намеса."],"en":["Systems are not connected; data is moved by hand, mostly through Excel.","Data is transferred by exporting and importing files.","Core systems (finance, sales, warehouse, production) exchange data automatically.","New applications connect in a standard way (API), with no manual steps."]}},{"id":"d3","name":{"bg":"Справки и показатели","en":"Reports and indicators"},"levels":{"bg":["Справките се правят ръчно в Excel при нужда.","Има стандартни справки, но цифрите се различават между отделите.","Ключовите показатели се виждат на общо табло от един източник на данни.","Показателите се преглеждат редовно и решенията се взимат по тях, а не по отделни справки."],"en":["Reports are built by hand in Excel when needed.","Standard reports exist, but figures differ between departments.","Key indicators are visible on a shared dashboard from one data source.","Indicators are reviewed regularly and decisions are made on them, not on one-off reports."]}},{"id":"d4","name":{"bg":"Анализ и прогнози","en":"Analysis and forecasting"},"levels":{"bg":["Данните не се анализират извън основните отчети.","Отделни хора анализират данни в Excel за конкретен въпрос.","Анализът на данни (например продажби, разходи, брак) е част от редовните решения.","Прогнози и автоматизация, включително изкуствен интелект, се използват върху подредени данни и се проверяват спрямо резултатите."],"en":["Data is not analysed beyond the basic reports.","Individual people analyse data in Excel for a specific question.","Data analysis (for example sales, costs, scrap) is part of routine decisions.","Forecasting and automation, including artificial intelligence, run on well-ordered data and are checked against results."]}}]},{"id":"tools","name":{"bg":"Инструменти","en":"Tools"},"questions":[{"id":"t1","name":{"bg":"Система за управление на ресурсите (ERP)","en":"Enterprise resource planning (ERP)"},"levels":{"bg":["Финансите, складът и поръчките се водят в отделни програми или таблици.","Има ERP или счетоводна програма, която покрива финансите и част от склада.","ERP покрива финанси, поръчки, склад и производство и се ползва от всички засегнати отдели.","Използването на ключовите функции се следи, а причините за заобикаляне с Excel се отстраняват."],"en":["Finance, stock and orders are kept in separate programs or spreadsheets.","There is an ERP or accounting program covering finance and part of the warehouse.","The ERP covers finance, orders, stock and production and is used by all departments concerned.","Use of key functions is tracked, and the reasons for working around it in Excel are removed."]}},{"id":"t2","name":{"bg":"Клиенти и оферти (CRM)","en":"Customers and quotes (CRM)"},"levels":{"bg":["Контактите и историята на клиентите са в имейли и лични бележки; офертите се правят ръчно.","Има CRM или обща таблица, но се попълва непълно; офертите са по шаблон.","Всички търговци работят в една CRM система, свързана с офертите и поръчките; цените и наличностите са актуални.","Данните от CRM се използват за прогноза на продажбите, а маржът по оферта се вижда предварително."],"en":["Customer contacts and history live in emails and personal notes; quotes are made by hand.","There is a CRM or shared spreadsheet, but it is filled in patchily; quotes follow a template.","All salespeople work in one CRM linked to quotes and orders; prices and stock are current.","CRM data is used to forecast sales, and the margin per quote is visible upfront."]}},{"id":"t3","name":{"bg":"Облак и инфраструктура","en":"Cloud and infrastructure"},"levels":{"bg":["Сървър в офиса, без ясна поддръжка и резервни копия.","Част от услугите са в облака, без обща политика.","Ясно е кое е в облака и кое локално; има договорена поддръжка и резервни копия.","Инфраструктурата се наблюдава и мащабира, а разходите се следят по услуга."],"en":["A server in the office, with no clear support or backups.","Some services are in the cloud, with no overall policy.","It is clear what runs in the cloud and what on-premises; support and backups are contracted.","Infrastructure is monitored and scaled, and costs are tracked per service."]}},{"id":"t4","name":{"bg":"Киберсигурност: технически мерки","en":"Cybersecurity: technical measures"},"levels":{"bg":["Антивирусна програма и пароли, без други мерки.","Част от мерките са въведени (например резервни копия), но не системно.","Въведени са многофакторна автентикация, редовни резервни копия, актуализации и обучение на служителите.","Мерките се проверяват редовно, например с тест за проникване и тест за възстановяване."],"en":["Antivirus and passwords, nothing more.","Some measures are in place (for example backups), but not systematically.","Multi-factor authentication, regular backups, updates and staff training are in place.","Measures are tested regularly, for example with a penetration test and a restore test."]}}]},{"id":"governance","name":{"bg":"Управление","en":"Governance"},"questions":[{"id":"g1","name":{"bg":"Цели и пътна карта","en":"Goals and roadmap"},"levels":{"bg":["Няма писмени цели за цифровизация; покупките са реакция на проблем или оферта.","Има списък с проекти по отдели, но без връзка с бизнес целите.","3–5 цифрови цели са изведени от стратегията и изискванията на ключовите клиенти; има пътна карта за 12 месеца с отговорници и срокове.","Целите и пътната карта се преглеждат поне веднъж на тримесечие спрямо измерени резултати и се коригират."],"en":["No written digitalisation goals; purchases react to a problem or an offer.","A list of projects by department, not linked to business goals.","3–5 digital goals are derived from the strategy and key customers' requirements; there is a 12-month roadmap with owners and deadlines.","Goals and roadmap are reviewed at least quarterly against measured results and adjusted."]}},{"id":"g2","name":{"bg":"Собственост и умения","en":"Ownership and skills"},"levels":{"bg":["Никой не отговаря за процес или данни от край до край; цифровизацията е „работа на ИТ“.","Отговорността е по отдели; проблемите между отделите остават без собственик.","Всеки основен процес и набор от основни данни има собственик; има вътрешен ръководител на цифровите проекти с отделено време.","Има план за умения по роли; собствениците управляват процесите с показатели и сами инициират подобрения."],"en":["Nobody owns a process or data end to end; digitalisation is \"IT's job\".","Responsibility sits with departments; problems between departments have no owner.","Every core process and master data set has an owner; there is an internal lead for digital projects with time set aside.","There is a skills plan by role; owners manage their processes with indicators and initiate improvements themselves."]}},{"id":"g3","name":{"bg":"Сигурност, съответствие и изисквания на клиентите","en":"Security, compliance and customer requirements"},"levels":{"bg":["Не знаем дали NIS2 или изискванията на клиентите ни засягат.","Отговаряме на въпросници за сигурност, когато ги получим, без доказателства.","Имаме описани политики, план за възстановяване и доказателства, които можем да покажем на клиент или одитор.","Сигурността е част от управлението на риска, отчита се пред ръководството и се подобрява след всеки инцидент или тест."],"en":["We do not know whether NIS2 or our customers' requirements apply to us.","We answer security questionnaires when they arrive, without evidence.","We have documented policies, a recovery plan and evidence we can show a customer or auditor.","Security is part of risk management, reported to management, and improved after every incident or test."]}},{"id":"g4","name":{"bg":"Инвестиции и ползи","en":"Investment and benefits"},"levels":{"bg":["Покупките се правят без оценка на ползата и без бюджет.","Оценява се цената, но не и очакваната полза; ИТ бюджетът е за поддръжка.","Всеки проект има очаквана полза и показател; има бюджет за развитие и проверка за програми за финансиране.","Ползите се измерват след внедряването и влияят на следващите решения; неизползваното се прекратява."],"en":["Purchases are made without assessing the benefit and without a budget.","The cost is assessed, but not the expected benefit; the IT budget is for maintenance.","Every project has an expected benefit and an indicator; there is a development budget and a check for funding programmes.","Benefits are measured after go-live and shape the next decisions; what is not used is discontinued."]}}]}],"ui":{"bg":{"yourLevel":"Вашето ниво","overall":"Общ среден резултат","outOf":"от 4","prelim":"Предварителен резултат","answered":"Отговорени","of":"от","area":"Област","score":"Резултат (1–4)","avg":"Среден","level":"Ниво","weakest":"Най-слаб въпрос","none":"Няма отговори","startHere":"Започнете от","next":"Следващото ниво изглежда така","tie":"Областите са с равен резултат.","noGap":"Всички попълнени въпроси са на най-високата оценка.","q":"въпроса"},"en":{"yourLevel":"Your level","overall":"Overall average","outOf":"out of 4","prelim":"Preliminary result","answered":"Answered","of":"of","area":"Area","score":"Score (1–4)","avg":"Average","level":"Level","weakest":"Weakest question","none":"No answers","startHere":"Start with","next":"The next level looks like this","tie":"These areas have equal scores.","noGap":"All answered questions are already at the highest score.","q":"questions"}}}</script>
         </div>
-        <aside class="aside no-print" aria-label="Напредък">
+        <aside class="aside no-print" aria-label="Напредък Progress">
           <div class="dma-progress-box">
-            <p class="t-label t-label--accent">Попълнени критерии</p>
-            <p class="t-h3" id="dma-progress" aria-live="polite">0 / 30</p>
-            <div class="dma-progress" role="progressbar" aria-label="Попълнени критерии" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><span id="dma-progress-bar"></span></div>
-            <a class="link-arrow" href="#rezultat">Към профила <span class="arrow" aria-hidden="true">→</span></a>
+            <p class="t-label t-label--accent"><span data-l="bg">Отговорени въпроси</span><span data-l="en" lang="en">Questions answered</span></p>
+            <p class="t-h3" id="dma-progress" aria-live="polite">0 / 16</p>
+            <div class="dma-progress" role="progressbar" aria-label="Отговорени въпроси Questions answered" aria-valuemin="0" aria-valuemax="16" aria-valuenow="0"><span id="dma-progress-bar"></span></div>
+            <a class="link-arrow" href="#rezultat"><span data-l="bg">Към резултата</span><span data-l="en" lang="en">Go to the result</span> <span class="arrow" aria-hidden="true">→</span></a>
           </div>
           <div class="stack stack--sm">
-            <button class="btn btn--secondary" type="button" data-print>Печат или PDF</button>
-            <button class="btn btn--secondary" type="button" id="dma-reset">Изчисти отговорите</button>
-            <a class="link-arrow" href="digitalna-zrelost-sredni-iznositeli.html#podhod">Как е изграден подходът <span class="arrow" aria-hidden="true">→</span></a>
+            <button class="btn btn--secondary" type="button" data-print><span data-l="bg">Печат или PDF</span><span data-l="en" lang="en">Print or PDF</span></button>
+            <button class="btn btn--secondary" type="button" id="dma-reset"><span data-l="bg">Изчисти отговорите</span><span data-l="en" lang="en">Clear answers</span></button>
+            <a class="link-arrow" href="digitalna-zrelost-sredni-iznositeli.html#podhod"><span data-l="bg">Как е изградена рамката</span><span data-l="en" lang="en">How the framework is built</span> <span class="arrow" aria-hidden="true">→</span></a>
           </div>
         </aside>
       </div>
@@ -1847,98 +1526,118 @@ a:hover .art svg { transform: scale(1.04); }
 })();
   </script>
   <script>
-// MSP Compass digital maturity self-assessment.
-// Runs entirely in the browser: no network requests, no analytics. Answers are kept
-// only in this browser's localStorage (key below) so a half-finished assessment
-// survives a reload; "Изчисти" removes them.
+// MSP Compass digital maturity self-assessment (framework: 4 levels x 4 areas x 4 questions, scored 1-4).
+// Runs entirely in the browser: no network requests, no analytics. Answers are kept only in this
+// browser's localStorage so a half-finished assessment survives a reload; "Clear answers" removes them.
 (() => {
   const form = document.getElementById("dma-form");
   if (!form) return;
-  const DIMS = JSON.parse(document.getElementById("dma-data").textContent);
-  const KEY = "msp-dma-v1";
-  const total = DIMS.reduce((n, d) => n + d.criteria.length, 0);
+  const DATA = JSON.parse(document.getElementById("dma-data").textContent);
+  const KEY = "msp-dma-v2";
+  const AREAS = DATA.areas;
+  const TOTAL = AREAS.reduce((n, a) => n + a.questions.length, 0);
 
+  try { localStorage.removeItem("msp-dma-v1"); } catch (e) { /* storage unavailable */ }
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
   const save = (s) => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* storage unavailable */ } };
   let state = load();
 
-  // Restore saved answers into the form.
   Object.entries(state).forEach(([name, value]) => {
-    const el = form.querySelector(`[name="${name}"][value="${value}"]`) || form.querySelector(`select[name="${name}"]`);
-    if (!el) return;
-    if (el.type === "radio") el.checked = true; else el.value = value;
+    const el = form.querySelector(`[name="${name}"][value="${value}"]`);
+    if (el) el.checked = true;
   });
 
-  const fmt = (x) => x.toFixed(1).replace(".", ",");
-  const val = (name) => { const v = Number(state[name]); return v >= 1 && v <= 4 ? v : null; };
+  const lang = () => (document.documentElement.dataset.lang === "en" ? "en" : "bg");
+  const ui = () => DATA.ui[lang()];
+  const fmt = (x) => (lang() === "en" ? x.toFixed(2) : x.toFixed(2).replace(".", ","));
+  const val = (id) => { const v = Number(state[id]); return v >= 1 && v <= 4 ? v : null; };
 
-  const out = {
-    progress: document.getElementById("dma-progress"),
-    bar: document.getElementById("dma-progress-bar"),
-    profile: document.getElementById("dma-profile"),
-    next: document.getElementById("dma-next"),
-    empty: document.getElementById("dma-empty"),
-    results: document.getElementById("dma-results"),
-  };
+  // Level thresholds: below 1.75 -> 1; 1.75 to below 2.5 -> 2; 2.5 to 3.25 inclusive -> 3; above 3.25 -> 4.
+  const levelOf = (avg) => (avg < 1.75 ? 1 : avg < 2.5 ? 2 : avg <= 3.25 ? 3 : 4);
+  const levelName = (n) => DATA.levels.find((l) => l.n === n).name[lang()];
+  const mean = (xs) => xs.reduce((a, b) => a + b, 0) / xs.length;
+
+  const el = (id) => document.getElementById(id);
 
   function render() {
-    const answered = DIMS.reduce((n, d) => n + d.criteria.filter((c) => val(c.id)).length, 0);
-    out.progress.textContent = `${answered} / ${total}`;
-    out.bar.style.width = `${(answered / total) * 100}%`;
-    out.bar.parentElement.setAttribute("aria-valuenow", String(answered));
-
-    const rows = [];
-    const gaps = [];
-    DIMS.forEach((d) => {
-      const scores = d.criteria.map((c) => ({ c, v: val(c.id) })).filter((x) => x.v);
-      const target = val(`t-${d.id}`) || 3;
-      if (!scores.length) {
-        rows.push(`<tr><th scope="row">${d.name}</th><td colspan="4" class="t-muted">Няма отговори</td></tr>`);
-        return;
-      }
-      const avg = scores.reduce((s, x) => s + x.v, 0) / scores.length;
-      const low = scores.reduce((a, b) => (b.v < a.v ? b : a));
-      const m = val(`m-${d.id}`), u = val(`u-${d.id}`);
-      const pct = (x) => `${((x - 1) / 3) * 100}%`;
-      rows.push(`<tr>
-        <th scope="row">${d.name}<span class="dma-sub">${scores.length} от ${d.criteria.length} критерия</span></th>
-        <td data-label="Профил"><div class="dma-bar" role="img" aria-label="Средно ${fmt(avg)}, цел ${target}"><span class="dma-bar__fill" style="width:${pct(avg)}"></span><span class="dma-bar__target" style="left:${pct(target)}"></span></div></td>
-        <td class="t-num" data-label="Средно">${fmt(avg)}</td>
-        <td data-label="Най-слаб критерий"><span class="${low.v < target ? "is-gap" : ""}">${low.v}</span> <span class="dma-sub">${low.c.name}</span></td>
-        <td class="t-num" data-label="Управление / разпространение">${m ? m : "–"} / ${u ? u : "–"}</td>
-      </tr>`);
-      scores.forEach((x) => { if (x.v < target) gaps.push({ d, c: x.c, v: x.v, gap: target - x.v }); });
+    const U = ui(), L = lang();
+    const all = [];
+    const rows = AREAS.map((a) => {
+      const qs = a.questions.map((q) => ({ q, v: val(q.id) })).filter((x) => x.v);
+      qs.forEach((x) => all.push(x.v));
+      return { a, qs, avg: qs.length ? mean(qs.map((x) => x.v)) : null };
     });
+    const answered = all.length;
+    el("dma-progress").textContent = `${answered} / ${TOTAL}`;
+    el("dma-progress-bar").style.width = `${(answered / TOTAL) * 100}%`;
+    el("dma-progress-bar").parentElement.setAttribute("aria-valuenow", String(answered));
 
-    out.profile.innerHTML = rows.join("");
-    out.empty.hidden = answered > 0;
-    out.results.hidden = answered === 0;
+    el("dma-empty").hidden = answered > 0;
+    el("dma-results").hidden = answered === 0;
+    if (!answered) return;
 
-    gaps.sort((a, b) => b.gap - a.gap || a.v - b.v);
-    out.next.innerHTML = gaps.length
-      ? gaps.slice(0, 6).map((g) => `<li>
-          <p class="t-label t-label--accent">${g.d.name} · ниво ${g.v} → ${g.v + 1}</p>
-          <p class="t-h4">${g.c.name}</p>
-          <p class="t-small">Следващото ниво изглежда така: ${g.c.levels[g.v]}</p>
-        </li>`).join("")
-      : `<li><p class="t-body">Няма критерии под целевото ниво сред попълнените.</p></li>`;
+    // Overall level.
+    const overall = mean(all);
+    const lvl = levelOf(overall);
+    el("dma-level").innerHTML = `
+      <span class="lvl lvl--${lvl} lvl--xl">${lvl}</span>
+      <div>
+        <p class="t-label t-label--accent">${answered < TOTAL ? `${U.prelim} · ${U.answered} ${answered} ${U.of} ${TOTAL}` : U.yourLevel}</p>
+        <p class="t-h2">${levelName(lvl)}</p>
+        <p class="t-body">${U.overall}: <strong>${fmt(overall)}</strong> ${U.outOf}</p>
+      </div>`;
+
+    // Table by area.
+    el("dma-head").innerHTML = [U.area, U.score, U.avg, U.level, U.weakest]
+      .map((h, i) => `<th scope="col"${i === 2 ? ' class="t-num"' : ""}>${h}</th>`).join("");
+    el("dma-profile").innerHTML = rows.map(({ a, qs, avg }) => {
+      if (avg === null) return `<tr><th scope="row">${a.name[L]}</th><td colspan="4" class="t-muted">${U.none}</td></tr>`;
+      const low = qs.reduce((x, y) => (y.v < x.v ? y : x));
+      const lv = levelOf(avg);
+      const pct = ((avg - 1) / 3) * 100;
+      return `<tr>
+        <th scope="row">${a.name[L]}<span class="dma-sub">${qs.length} ${U.of} ${a.questions.length} ${U.q}</span></th>
+        <td data-label="${U.score}"><div class="dma-bar" role="img" aria-label="${fmt(avg)}"><span class="dma-bar__fill" style="width:${pct}%"></span></div></td>
+        <td class="t-num" data-label="${U.avg}">${fmt(avg)}</td>
+        <td data-label="${U.level}"><span class="lvl lvl--${lv}">${lv}</span> ${levelName(lv)}</td>
+        <td data-label="${U.weakest}">${low.v} · ${low.q.name[L]}</td>
+      </tr>`;
+    }).join("");
+
+    // Priorities: the weakest area (all areas tied for lowest) and its lowest-scored questions.
+    const scored = rows.filter((r) => r.avg !== null);
+    const min = Math.min(...scored.map((r) => r.avg));
+    const weakest = scored.filter((r) => Math.abs(r.avg - min) < 1e-9);
+    const items = [];
+    weakest.forEach(({ a, qs }) => {
+      qs.filter((x) => x.v < 4).sort((x, y) => x.v - y.v).slice(0, 2).forEach(({ q, v }) => {
+        items.push(`<li>
+          <p class="t-label t-label--accent">${U.startHere}: ${a.name[L]} · ${q.name[L]}</p>
+          <p class="t-h4">${v} → ${v + 1}</p>
+          <p class="t-small">${U.next}: ${q.levels[L][v]}</p>
+        </li>`);
+      });
+    });
+    const tieNote = weakest.length > 1 ? `<li><p class="t-small">${U.tie}</p></li>` : "";
+    el("dma-next").innerHTML = items.length ? tieNote + items.join("") : `<li><p class="t-body">${U.noGap}</p></li>`;
   }
 
   form.addEventListener("change", (e) => {
-    const el = e.target;
-    if (!el.name) return;
-    state[el.name] = el.value;
+    const t = e.target;
+    if (!t.name) return;
+    state[t.name] = t.value;
     save(state);
     render();
   });
 
-  document.getElementById("dma-reset").addEventListener("click", () => {
+  el("dma-reset").addEventListener("click", () => {
     state = {};
     try { localStorage.removeItem(KEY); } catch (e) { /* storage unavailable */ }
     form.reset();
     render();
   });
 
+  document.addEventListener("msp:lang", render);
   render();
 })();
   </script>

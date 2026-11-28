@@ -6,11 +6,11 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { PRINCIPLES, EMAIL } from "./content.mjs";
 import {
-  WP, SOURCES, INDICATORS, FRAMEWORKS, PUBLIC_TOOL, LEVELS, LENSES, DIMENSIONS,
+  WP, SOURCES, INDICATORS, FRAMEWORKS, PUBLIC_TOOL, LEVELS, AREAS,
   PRINCIPLES_WP, PROCESS, PITFALLS, HYPOTHESES,
 } from "./whitepaper.mjs";
 import {
-  WP_EN, SOURCES_EN, INDICATORS_EN, FRAMEWORKS_EN, PUBLIC_TOOL_EN, LEVELS_EN, LENSES_EN, DIMENSIONS_EN, TOC_EN, sectionsEn,
+  WP_EN, SOURCES_EN, INDICATORS_EN, FRAMEWORKS_EN, PUBLIC_TOOL_EN, LEVELS_EN, AREAS_EN, TOC_EN, sectionsEn,
 } from "./whitepaper-en.mjs";
 import { page, arrow, art, insight, t, tb, asset } from "./layout.mjs";
 
@@ -50,8 +50,8 @@ const toolCard = () => insight({
   href: "samoocenka-digitalna-zrelost.html",
   type: t("Инструмент", "Tool"),
   title: t("Самооценка на цифровата зрялост", "Digital maturity self-assessment"),
-  excerpt: t("30 критерия в 8 измерения. Резултатът се изчислява във вашия браузър и не се изпраща никъде.", "30 criteria in 8 dimensions. Scored in your browser; nothing is sent anywhere. In Bulgarian."),
-  meta: `<span>${t("около 20 минути", "about 20 minutes")}</span>`,
+  excerpt: t("16 въпроса в 4 области: процеси, данни, инструменти и управление. Резултатът се изчислява във вашия браузър и не се изпраща никъде.", "16 questions in 4 areas: processes, data, tools and governance. Scored in your browser; nothing is sent anywhere."),
+  meta: `<span>${t("около 10 минути", "about 10 minutes")}</span>`,
   artHtml: art("gauge", "teal"),
 });
 
@@ -176,9 +176,9 @@ ${pageHero({
 // The article is rendered twice: Bulgarian (default) and English (shown via the EN toggle).
 // English ids carry the prefix "en-" so anchors and source links stay unique.
 const DATA = {
-  bg: { INDICATORS, FRAMEWORKS, PUBLIC_TOOL, DIMENSIONS, LEVELS, LENSES, PRINCIPLES_WP, PROCESS, PITFALLS, HYPOTHESES,
+  bg: { INDICATORS, FRAMEWORKS, PUBLIC_TOOL, AREAS, LEVELS, PRINCIPLES_WP, PROCESS, PITFALLS, HYPOTHESES,
         srcText: (id) => SOURCES.find((s) => s.id === id).text, P: "" },
-  en: { INDICATORS: INDICATORS_EN, FRAMEWORKS: FRAMEWORKS_EN, PUBLIC_TOOL: PUBLIC_TOOL_EN, DIMENSIONS: DIMENSIONS_EN, LEVELS: LEVELS_EN, LENSES: LENSES_EN,
+  en: { INDICATORS: INDICATORS_EN, FRAMEWORKS: FRAMEWORKS_EN, PUBLIC_TOOL: PUBLIC_TOOL_EN, AREAS: AREAS_EN, LEVELS: LEVELS_EN,
         srcText: (id) => SOURCES_EN[id], P: "en-" },
 };
 const LBL = {
@@ -188,11 +188,10 @@ const LBL = {
     fwAria: "Таблица: консултантски рамки", fwCap: "Рамки за цифрова зрялост на консултантски компании и един публичен инструмент на ЕС",
     fwCols: ["Рамка", "Измерения", "Скала", "Брой критерии", "Доказателствена база", "Ограничения за фирма с 60 души"],
     fwShort: ["Измерения", "Скала", "Брой критерии", "Доказателствена база", "Ограничения"], publicTool: "Публичен инструмент",
-    dimAria: "Таблица: осемте измерения", dimCap: "Осемте измерения, ключовият въпрос и какво показват националните данни",
-    dimCols: ["Измерение", "Ключов въпрос", "Национални данни за България"],
-    lvlAria: "Таблица: скала на зрялост", lvlCap: "Скала в четири нива", lvlCols: ["Ниво", "Наименование", "Как изглежда"],
-    lensAria: "Таблица: две гледни точки", lensCap: "Двете гледни точки за всяко измерение", level: "Ниво",
-    criteria: "критерия", toc: "Съдържание",
+    areaAria: "Таблица: четирите области", areaCap: "Четирите области, техните въпроси и какво показват националните данни",
+    areaCols: ["Област", "Въпроси", "Национални данни за България"],
+    lvlAria: "Таблица: нива на зрялост", lvlCap: "Четири нива и среден резултат за всяко", lvlCols: ["Ниво", "Наименование", "Как изглежда", "Среден резултат"],
+    questions: "въпроса", toc: "Съдържание",
   },
   en: {
     indAria: "Table: Bulgaria vs the EU", indCap: "Share of enterprises with 50–249 employees unless stated otherwise (%)",
@@ -200,11 +199,10 @@ const LBL = {
     fwAria: "Table: consulting frameworks", fwCap: "Digital maturity frameworks from consulting firms, plus one public EU tool",
     fwCols: ["Framework", "Dimensions", "Scale", "Number of criteria", "Evidence base", "Limits for a 60-person firm"],
     fwShort: ["Dimensions", "Scale", "Number of criteria", "Evidence base", "Limits"], publicTool: "Public tool",
-    dimAria: "Table: the eight dimensions", dimCap: "The eight dimensions, the key question and what national data shows",
-    dimCols: ["Dimension", "Key question", "National data for Bulgaria"],
-    lvlAria: "Table: maturity scale", lvlCap: "A four-level scale", lvlCols: ["Level", "Name", "What it looks like"],
-    lensAria: "Table: two perspectives", lensCap: "The two perspectives for each dimension", level: "Level",
-    criteria: "criteria", toc: "Contents",
+    areaAria: "Table: the four areas", areaCap: "The four areas, their questions and what national data shows",
+    areaCols: ["Area", "Questions", "National data for Bulgaria"],
+    lvlAria: "Table: maturity levels", lvlCap: "Four levels and the average score for each", lvlCols: ["Level", "Name", "What it looks like", "Average score"],
+    questions: "questions", toc: "Contents",
   },
 };
 const makeCite = (P) => (...ids) => (ids.length
@@ -238,18 +236,15 @@ function wpParts(lang) {
       `${D.FRAMEWORKS.map(fwRow).join("\n              ")}
               <tr class="data-table__group"><th scope="rowgroup" colspan="6">${L.publicTool}</th></tr>
               ${fwRow(D.PUBLIC_TOOL)}`),
-    dimTable: wrap(L.dimAria, "data-table", L.dimCap,
-      L.dimCols.map((h) => `<th scope="col">${h}</th>`).join(""),
-      D.DIMENSIONS.map((d, i) => `<tr><th scope="row">${i + 1}. ${d.name}</th><td>${d.question}</td><td>${d.data} ${c(...(d.src || []))}</td></tr>`).join("\n              ")),
+    areaTable: wrap(L.areaAria, "data-table", L.areaCap,
+      L.areaCols.map((h) => `<th scope="col">${h}</th>`).join(""),
+      D.AREAS.map((d, i) => `<tr><th scope="row">${i + 1}. ${d.name}<span class="dma-sub">${d.text}</span></th><td><ul class="mini-list">${d.questions.map((q) => `<li>${q.name}</li>`).join("")}</ul></td><td>${d.data} ${c(...(d.src || []))}</td></tr>`).join("\n              ")),
     levelTable: wrap(L.lvlAria, "data-table", L.lvlCap,
-      `<th scope="col" class="t-num">${L.lvlCols[0]}</th><th scope="col">${L.lvlCols[1]}</th><th scope="col">${L.lvlCols[2]}</th>`,
-      D.LEVELS.map((l) => `<tr><td class="t-num"><span class="lvl lvl--${l.n}">${l.n}</span></td><th scope="row">${l.name}</th><td>${l.text}</td></tr>`).join("\n              ")),
-    lensTable: wrap(L.lensAria, "data-table", L.lensCap,
-      `<th scope="col" class="t-num">${L.level}</th><th scope="col">${D.LENSES.manage.name}: ${D.LENSES.manage.q}</th><th scope="col">${D.LENSES.use.name}: ${D.LENSES.use.q}</th>`,
-      [0, 1, 2, 3].map((i) => `<tr><td class="t-num">${i + 1}</td><td>${D.LENSES.manage.levels[i]}</td><td>${D.LENSES.use.levels[i]}</td></tr>`).join("\n              ")),
-    criteriaAppendix: D.DIMENSIONS.map((d, i) => `<details class="crit-group">
-            <summary><span class="t-h4">${i + 1}. ${d.name}</span><span class="dma-sub">${d.criteria.length} ${L.criteria}</span></summary>
-            ${d.criteria.map((cr) => `<div class="crit">
+      `<th scope="col" class="t-num">${L.lvlCols[0]}</th><th scope="col">${L.lvlCols[1]}</th><th scope="col">${L.lvlCols[2]}</th><th scope="col" class="t-num">${L.lvlCols[3]}</th>`,
+      D.LEVELS.map((l) => `<tr><td class="t-num"><span class="lvl lvl--${l.n}">${l.n}</span></td><th scope="row">${l.name}</th><td>${l.text}</td><td class="t-num">${l.range}</td></tr>`).join("\n              ")),
+    criteriaAppendix: D.AREAS.map((d, i) => `<details class="crit-group">
+            <summary><span class="t-h4">${i + 1}. ${d.name}</span><span class="dma-sub">${d.questions.length} ${L.questions}</span></summary>
+            ${d.questions.map((cr) => `<div class="crit">
               <p class="crit__name">${cr.id.toUpperCase()} · ${cr.name}</p>
               <ol class="crit__levels">${cr.levels.map((l, j) => `<li><span class="lvl lvl--${j + 1}">${j + 1}</span><span>${l}</span></li>`).join("")}</ol>
             </div>`).join("\n            ")}
@@ -265,13 +260,13 @@ const TOC = [
   ["zashto", "1. Защо темата е важна"],
   ["dnes", "2. Къде сме днес"],
   ["ramki", "3. Какво предлагат консултантските рамки"],
-  ["podhod", "4. Подход в осем измерения"],
+  ["podhod", "4. Рамка за оценка"],
   ["proces", "5. Процесът: 4–6 седмици"],
   ["kapani", "6. Пет капана"],
   ["mostove", "7. Инструменти за прехода"],
   ["posoka", "8. Накъде се движат изискванията"],
   ["hipotezi", "9. Хипотези за проверка"],
-  ["kriterii", "Приложение: 30 критерия"],
+  ["kriterii", "Приложение: 16 въпроса"],
   ["metodologia", "Методологични бележки"],
   ["iztochnici", "Източници"],
 ];
@@ -287,7 +282,7 @@ const sectionsBg = (x) => {
               <li><strong>Разликата в изкуствения интелект расте:</strong> при фирмите с 50–249 заети тя се увеличава от 7,5 процентни пункта през 2023 г. до 17,1 пункта през 2025 г. ${c(2)}</li>
               <li><strong>По сигурност България е последна в ЕС:</strong> 31,3% от българските предприятия прилагат поне 5 от 11 мерки за киберсигурност при 56,9% в ЕС, най-ниският дял в ЕС (2024). ${c(9)}</li>
               <li><strong>Прегледахме 6 консултантски рамки и 1 публичен инструмент на ЕС.</strong> Всички съчетават стратегия и операции, но бенчмарковете им са изградени върху големи компании.</li>
-              <li><strong>Предлагаме подход в 8 измерения и 4 нива</strong> с 30 наблюдаеми критерия и безплатна самооценка, която работи изцяло във вашия браузър.</li>
+              <li><strong>Предлагаме рамка в 4 области и 4 нива</strong> (процеси, данни, инструменти, управление; 16 въпроса с оценка от 1 до 4) и безплатна самооценка, която работи изцяло във вашия браузър.</li>
               <li><strong>Пет хипотези</strong> са формулирани за проверка. Все още няма резултати от проучване.</li>
             </ul>
           </div>`],
@@ -321,24 +316,31 @@ const sectionsBg = (x) => {
           <ul class="ticks">
             <li>Всички рамки съчетават стратегия и операции. Deloitte отчита, че фокусът само върху едното от двете не носи очаквания ефект върху печалбата и приходите. ${c(14)}</li>
             <li>Скалите са между 3 и 6 нива и описват преход от отделни инициативи към цялостна промяна. ${c(12, 13, 14, 15)}</li>
-            <li>KPMG разделя две гледни точки: колко целенасочено се управлява цифровизацията и колко широко се използва. ${c(15)} Заимстваме тази идея.</li>
+            <li>KPMG разделя две гледни точки: колко целенасочено се управлява цифровизацията и колко широко се използва. ${c(15)}</li>
             <li>Бенчмарковете на консултантските компании са изградени основно върху големи компании. За фирма с 60 души сравнението с „лидерите“ е по-малко полезно от профила спрямо собствените ѝ цели.</li>
           </ul>`],
 
-  ["podhod", "4. Подход за оценка в осем измерения", `
-          <p class="callout callout--plain"><strong>Авторски подход на МСП Компас.</strong> Изграден е от прегледаните рамки и е пригоден за фирми с 30–150 заети. Все още не е проверен с проучване.</p>
+  ["podhod", "4. Рамка за оценка: четири области, четири нива", `
+          <p class="callout callout--plain"><strong>Авторска рамка на МСП Компас.</strong> Изградена е от прегледаните рамки и е пригодена за фирми с 30–150 заети. Въпросникът е проект: още не е проверен с проучване и преди да се ползва в такова, ще бъде прегледан от 2–3 собственици на МСП.</p>
           <h3 class="t-h3">Четири принципа</h3>
           <ol class="steps-big">
             ${PRINCIPLES_WP.map((p) => `<li><div class="stack stack--xs"><h4 class="t-h4">${p.name}</h4><p class="t-body">${p.text}</p></div></li>`).join("\n            ")}
           </ol>
-          <h3 class="t-h3">Осем измерения</h3>
-          ${x.dimTable}
           <h3 class="t-h3">Четири нива</h3>
-          <p class="t-body">Всеки от 30-те критерия има описание за всяко ниво, което може да се провери на място. Пълният списък е в <a href="#kriterii">приложението</a> и в <a href="samoocenka-digitalna-zrelost.html">самооценката</a>.</p>
+          <p class="t-body">Фирмата се отнася към едно от четири нива според средния резултат от отговорите ѝ.</p>
           ${x.levelTable}
-          <h3 class="t-h3">Две гледни точки</h3>
-          <p class="t-body">За всяко измерение се отговаря и на два въпроса: колко целенасочено се управлява и колко широко се използва. Фирма може да има добре управляван проект, който се ползва само в един отдел, или обратното. Двете оценки показват къде е проблемът.</p>
-          ${x.lensTable}`],
+          <h3 class="t-h3">Четири области</h3>
+          <p class="t-body">Оценяват се четири области: процеси, данни, инструменти и управление. Всяка има четири въпроса, а всеки въпрос се оценява от 1 до 4. За всеки въпрос има описание на това как изглежда всяка оценка, за да може да се провери на място. Пълният списък е в <a href="#kriterii">приложението</a> и в <a href="samoocenka-digitalna-zrelost.html">самооценката</a>.</p>
+          ${x.areaTable}
+          <h3 class="t-h3">Как се изчислява резултатът</h3>
+          <ol class="steps-big">
+            <li><p class="t-body">Всеки от 16-те въпроса се оценява от 1 до 4.</p></li>
+            <li><p class="t-body">Резултатът по област е средната стойност на четирите ѝ отговора.</p></li>
+            <li><p class="t-body">Общият резултат е средната стойност на всички 16 отговора.</p></li>
+            <li><p class="t-body">Нивото следва прага в таблицата по-горе, както за общия резултат, така и за всяка област. Резултат точно 1,75 или 2,5 попада в по-високото ниво; точно 3,25 е ниво 3.</p></li>
+            <li><p class="t-body">Приоритет е областта с най-нисък среден резултат и в нея въпросите с най-ниска оценка.</p></li>
+          </ol>
+          <p class="t-body"><strong>Ограничения.</strong> Самооценката е субективна, а средната стойност може да скрие слабо място. Затова резултатът винаги показва най-слабата област и най-слабите въпроси. Когато оценката се прави с консултант, всеки отговор се подкрепя с доказателство (вижте следващия раздел).</p>`],
 
   ["proces", "5. Процесът: 4–6 седмици", `
           <ol class="steps-big">
@@ -352,7 +354,7 @@ const sectionsBg = (x) => {
 
   ["mostove", "7. Инструменти за прехода", `
           <h3 class="t-h3">Самооценка</h3>
-          <p class="t-body"><a href="samoocenka-digitalna-zrelost.html">Самооценката</a> съдържа същите 30 критерия. Показва профил по измерения, най-слабия критерий във всяко измерение и как изглежда следващото ниво. Изчислява се изцяло във вашия браузър; нищо не се изпраща.</p>
+          <p class="t-body"><a href="samoocenka-digitalna-zrelost.html">Самооценката</a> съдържа същите 16 въпроса. Показва вашето ниво, резултата по всяка област, най-слабата област и как изглежда следващото ниво за най-слабите ѝ въпроси. Изчислява се изцяло във вашия браузър; нищо не се изпраща.</p>
           <h3 class="t-h3">Оценка чрез европейски център за цифрови иновации</h3>
           <p class="t-body">В България работят 12 европейски центъра за цифрови иновации (EDIH), финансирани с 31,8 млн. евро по програмата PRIDST. ${c(9)} Те прилагат общоевропейския инструмент DMA преди и след своята подкрепа. ${c(18)} Според ЕК достъпът до услугите им се затруднява от административна сложност. ${c(9)} Списъкът на центровете е в <a href="${x.srcUrl(21)}" rel="noopener">каталога на ЕК</a>. ${c(21)}</p>
           <h3 class="t-h3">Програми за финансиране</h3>
@@ -373,7 +375,7 @@ const sectionsBg = (x) => {
           <p class="callout callout--plain"><strong>Тълкуване.</strong> Този раздел е нашият прочит на източниците, а не установен факт.</p>
           <h3 class="t-h4">Основите за данни и ИИ стават условие</h3>
           <p class="t-body">Факт: при фирмите с 50–249 заети използването на ИИ в България е нараснало от 5,5% през 2023 г. до 13,3% през 2025 г., но в ЕС е нараснало от 13,1% до 30,4%. ${c(2)} ЕК препоръчва на България да ускори използването на ИИ, облачни услуги и анализ на данни сред МСП чрез повече консултантска подкрепа и умения. ${c(9)}</p>
-          <p class="t-body">Тълкуване: ИИ дава резултат само върху подредени основни данни и свързани системи. За повечето средни фирми първата стъпка към ИИ вероятно е измерението „Данни и технологична основа“, а не нов инструмент.</p>
+          <p class="t-body">Тълкуване: ИИ дава резултат само върху подредени основни данни и свързани системи. За повечето средни фирми първата стъпка към ИИ вероятно е областта „Данни“, а не нов инструмент.</p>
           <h3 class="t-h4">Сигурността и данните стават изискване на купувачите</h3>
           <p class="t-body">Факт: през февруари 2026 г. България въведе директивата NIS2 в Закона за киберсигурност. Обхватът е 18 сектора, а изискванията за управление на риска и докладване са по-строги за средните и големите предприятия. ${c(9)} По пулс-проучване на БСК от пролетта на 2025 г. само 9,4% от фирмите се смятат за напълно готови, а над една трета не са започнали подготовка или не знаят за задълженията си. ${c(9)}</p>
           <p class="t-body">Тълкуване: клиентите в обхвата на NIS2 ще изискват повече доказателства за сигурност и от своите доставчици. За износителите въпросниците за сигурност вероятно ще станат част от търговския разговор.</p>`],
@@ -389,8 +391,8 @@ const sectionsBg = (x) => {
             </li>`).join("\n            ")}
           </ol>`],
 
-  ["kriterii", "Приложение: 30 критерия с описания на нивата", `
-          <p class="t-body no-print">Отворете измерение, за да видите критериите. При печат всички се отварят автоматично.</p>
+  ["kriterii", "Приложение: 16 въпроса с описание на всяка оценка", `
+          <p class="t-body no-print">Отворете област, за да видите въпросите ѝ. При печат всички се отварят автоматично.</p>
           ${x.criteriaAppendix}`],
 
   ["metodologia", "Методологични бележки и ограничения", `
@@ -487,28 +489,34 @@ ${renderSections("en")}
 });
 
 /* ================================================================ self-assessment */
-const toolData = DIMENSIONS.map((d) => ({ id: d.id, name: d.name, criteria: d.criteria.map((c) => ({ id: c.id, name: c.name, levels: c.levels })) }));
-const sel = (name, label, opts, def = "") => `<div class="field field--inline">
-                <label for="${name}">${label}</label>
-                <select class="select input" id="${name}" name="${name}">
-                  ${def === "" ? `<option value="">Изберете</option>` : ""}
-                  ${opts.map((o, i) => `<option value="${i + 1}"${String(i + 1) === def ? " selected" : ""}>${i + 1} · ${o}</option>`).join("")}
-                </select>
-              </div>`;
+// Bilingual data for the in-browser scorer (assets/js/assessment.js). Nothing here is sent anywhere.
+const toolData = {
+  levels: LEVELS.map((l, i) => ({ n: l.n, name: { bg: l.name, en: LEVELS_EN[i].name } })),
+  areas: AREAS.map((d, ai) => ({
+    id: d.id, name: { bg: d.name, en: AREAS_EN[ai].name },
+    questions: d.questions.map((q, qi) => ({
+      id: q.id, name: { bg: q.name, en: AREAS_EN[ai].questions[qi].name },
+      levels: { bg: q.levels, en: AREAS_EN[ai].questions[qi].levels },
+    })),
+  })),
+  ui: {
+    bg: { yourLevel: "Вашето ниво", overall: "Общ среден резултат", outOf: "от 4", prelim: "Предварителен резултат", answered: "Отговорени", of: "от",
+          area: "Област", score: "Резултат (1–4)", avg: "Среден", level: "Ниво", weakest: "Най-слаб въпрос", none: "Няма отговори",
+          startHere: "Започнете от", next: "Следващото ниво изглежда така", tie: "Областите са с равен резултат.", noGap: "Всички попълнени въпроси са на най-високата оценка.", q: "въпроса" },
+    en: { yourLevel: "Your level", overall: "Overall average", outOf: "out of 4", prelim: "Preliminary result", answered: "Answered", of: "of",
+          area: "Area", score: "Score (1–4)", avg: "Average", level: "Level", weakest: "Weakest question", none: "No answers",
+          startHere: "Start with", next: "The next level looks like this", tie: "These areas have equal scores.", noGap: "All answered questions are already at the highest score.", q: "questions" },
+  },
+};
 
-const toolForm = DIMENSIONS.map((d, i) => `
-          <fieldset class="dma-dim" id="dim-${d.id}">
-            <legend><span class="t-label t-label--accent">Измерение ${i + 1} от 8</span><span class="t-h3">${d.name}</span></legend>
-            <p class="t-body">${d.question}</p>
-            <div class="dma-lenses">
-              ${sel(`m-${d.id}`, `${LENSES.manage.name}: ${LENSES.manage.q}`, LENSES.manage.levels)}
-              ${sel(`u-${d.id}`, `${LENSES.use.name}: ${LENSES.use.q}`, LENSES.use.levels)}
-              ${sel(`t-${d.id}`, "Целево ниво за това измерение (според стратегията)", LEVELS.map((l) => l.name), "3")}
-            </div>
-            ${d.criteria.map((c) => `<fieldset class="dma-crit">
-              <legend>${c.id.toUpperCase()} · ${c.name}</legend>
+const toolForm = AREAS.map((d, ai) => `
+          <fieldset class="dma-dim" id="area-${d.id}">
+            <legend><span class="t-label t-label--accent">${t(`Област ${ai + 1} от 4`, `Area ${ai + 1} of 4`)}</span><span class="t-h3">${t(d.name, AREAS_EN[ai].name)}</span></legend>
+            <p class="t-body">${t(d.text, AREAS_EN[ai].text)}</p>
+            ${d.questions.map((q, qi) => `<fieldset class="dma-crit">
+              <legend>${q.id.toUpperCase()} · ${t(q.name, AREAS_EN[ai].questions[qi].name)}</legend>
               <div class="dma-options">
-                ${c.levels.map((l, j) => `<label class="dma-opt"><input type="radio" name="${c.id}" value="${j + 1}"><span class="lvl lvl--${j + 1}">${j + 1}</span><span>${l}</span></label>`).join("\n                ")}
+                ${q.levels.map((l, j) => `<label class="dma-opt"><input type="radio" name="${q.id}" value="${j + 1}"><span class="lvl lvl--${j + 1}">${j + 1}</span><span>${t(l, AREAS_EN[ai].questions[qi].levels[j])}</span></label>`).join("\n                ")}
               </div>
             </fieldset>`).join("\n            ")}
           </fieldset>`).join("\n");
@@ -516,28 +524,27 @@ const toolForm = DIMENSIONS.map((d, i) => `
 write("samoocenka-digitalna-zrelost.html", {
   title: "Самооценка на цифровата зрялост · МСП Компас",
   titleEn: "Digital maturity self-assessment · MSP Compass",
-  description: "Безплатна самооценка на цифровата зрялост в 8 измерения и 30 критерия за фирми с 30–150 заети. Изчислява се във вашия браузър; нищо не се изпраща.",
+  description: "Безплатна самооценка на цифровата зрялост: 16 въпроса в 4 области (процеси, данни, инструменти, управление) и 4 нива. Изчислява се във вашия браузър; нищо не се изпраща.",
   head: `  <meta property="og:type" content="website">`,
   script: asset("assets/js/assessment.js"),
   main: `
 ${pageHero({
   crumbs: [["index.html", home], [null, t("Самооценка", "Self-assessment")]],
   label: t("Инструмент", "Tool"),
-  title: "Самооценка на цифровата зрялост",
-  lead: "30 критерия в 8 измерения, по подхода от анализа „" + WP.shortTitle + "“. Около 20 минути.",
+  title: t("Самооценка на цифровата зрялост", "Digital maturity self-assessment"),
+  lead: t("16 въпроса в 4 области: процеси, данни, инструменти и управление. Около 10 минути.", "16 questions in 4 areas: processes, data, tools and governance. About 10 minutes."),
 })}
 
     <section class="section">
       <div class="container article">
         <div class="article__main">
-          <div class="notice" data-l="en" lang="en"><strong>In English.</strong> This self-assessment is in Bulgarian. It runs entirely in your browser: answers are never sent anywhere, and are kept only in this browser so you can come back later. Use “Изчисти отговорите” to delete them.</div>
           <div class="callout">
-            <p class="t-label t-label--accent">Как работи</p>
+            <p class="t-label t-label--accent">${t("Как работи", "How it works")}</p>
             <ul>
-              <li>За всеки критерий изберете описанието, което най-точно отговаря на това, което се вижда във фирмата днес. Ако се колебаете, изберете по-ниското ниво.</li>
-              <li>Не е нужно да попълните всичко. Резултатът се обновява след всеки отговор.</li>
-              <li>Целевото ниво по подразбиране е 3. Променете го там, където стратегията ви изисква друго.</li>
-              <li><strong>Поверителност:</strong> отговорите се изчисляват във вашия браузър и не се изпращат никъде. Пазят се само в този браузър, докато не натиснете „Изчисти отговорите“.</li>
+              <li>${t("За всеки въпрос изберете описанието, което най-точно отговаря на това, което се вижда във фирмата днес. Ако се колебаете, изберете по-ниската оценка.", "For each question, choose the description that best matches what you can see in the firm today. If in doubt, choose the lower score.")}</li>
+              <li>${t("Всеки отговор е оценка от 1 до 4. Нивото се определя по средния резултат: под 1,75 е ниво 1; от 1,75 до 2,5 е ниво 2; от 2,5 до 3,25 е ниво 3; над 3,25 е ниво 4.", "Each answer is a score from 1 to 4. The level follows the average score: below 1.75 is level 1; 1.75 to 2.5 is level 2; 2.5 to 3.25 is level 3; above 3.25 is level 4.")}</li>
+              <li>${t("Не е нужно да попълните всичко. Резултатът се обновява след всеки отговор и е предварителен, докато не отговорите на всичките 16 въпроса.", "You do not have to answer everything. The result updates after every answer and stays preliminary until all 16 questions are answered.")}</li>
+              <li><strong>${t("Поверителност:", "Privacy:")}</strong> ${t("отговорите се изчисляват във вашия браузър и не се изпращат никъде. Пазят се само в този браузър, докато не натиснете „Изчисти отговорите“.", "answers are calculated in your browser and are never sent anywhere. They are kept only in this browser until you press “Clear answers”.")}</li>
             </ul>
           </div>
           <form id="dma-form" class="dma-form" onsubmit="return false">
@@ -545,34 +552,35 @@ ${toolForm}
           </form>
 
           <section id="rezultat" aria-labelledby="rezultat-h" class="dma-results-wrap">
-            <h2 class="t-h2" id="rezultat-h">Вашият профил</h2>
-            <p class="t-body" id="dma-empty">Отговорете на поне един критерий, за да видите профила.</p>
+            <h2 class="t-h2" id="rezultat-h">${t("Вашият резултат", "Your result")}</h2>
+            <p class="t-body" id="dma-empty">${t("Отговорете на поне един въпрос, за да видите резултата.", "Answer at least one question to see your result.")}</p>
             <div id="dma-results" hidden>
-              <div class="table-wrap" role="region" aria-label="Профил по измерения" tabindex="0">
+              <div class="dma-level" id="dma-level" aria-live="polite"></div>
+              <div class="table-wrap" role="region" aria-label="${t("Резултат по области", "Score by area").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()}" tabindex="0">
                 <table class="data-table data-table--stack">
-                  <caption>Средно ниво, най-слаб критерий и двете гледни точки по измерения. Вертикалната линия показва целта.</caption>
-                  <thead><tr><th scope="col">Измерение</th><th scope="col">Профил (1–4)</th><th scope="col" class="t-num">Средно</th><th scope="col">Най-слаб критерий</th><th scope="col" class="t-num">Управл. / разпростр.</th></tr></thead>
+                  <caption>${t("Среден резултат и ниво по области. Най-слабият въпрос във всяка област е посочен отделно.", "Average score and level by area. The weakest question in each area is shown separately.")}</caption>
+                  <thead><tr id="dma-head"></tr></thead>
                   <tbody id="dma-profile"></tbody>
                 </table>
               </div>
-              <h3 class="t-h3">Откъде да започнете</h3>
-              <p class="t-body">Критериите с най-голяма разлика спрямо целта и как изглежда следващото им ниво. Това е отправна точка за разговор, а не препоръка.</p>
+              <h3 class="t-h3">${t("Откъде да започнете", "Where to start")}</h3>
+              <p class="t-body">${t("Най-слабата област и въпросите в нея с най-ниска оценка. Това е отправна точка за разговор, а не препоръка.", "The weakest area and its lowest-scoring questions. This is a starting point for discussion, not a recommendation.")}</p>
               <ol class="dma-next" id="dma-next"></ol>
             </div>
           </section>
           <script type="application/json" id="dma-data">${JSON.stringify(toolData).replace(/</g, "\\u003c")}</script>
         </div>
-        <aside class="aside no-print" aria-label="Напредък">
+        <aside class="aside no-print" aria-label="${t("Напредък", "Progress").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()}">
           <div class="dma-progress-box">
-            <p class="t-label t-label--accent">Попълнени критерии</p>
-            <p class="t-h3" id="dma-progress" aria-live="polite">0 / 30</p>
-            <div class="dma-progress" role="progressbar" aria-label="Попълнени критерии" aria-valuemin="0" aria-valuemax="30" aria-valuenow="0"><span id="dma-progress-bar"></span></div>
-            <a class="link-arrow" href="#rezultat">Към профила ${arrow}</a>
+            <p class="t-label t-label--accent">${t("Отговорени въпроси", "Questions answered")}</p>
+            <p class="t-h3" id="dma-progress" aria-live="polite">0 / 16</p>
+            <div class="dma-progress" role="progressbar" aria-label="${t("Отговорени въпроси", "Questions answered").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim()}" aria-valuemin="0" aria-valuemax="16" aria-valuenow="0"><span id="dma-progress-bar"></span></div>
+            <a class="link-arrow" href="#rezultat">${t("Към резултата", "Go to the result")} ${arrow}</a>
           </div>
           <div class="stack stack--sm">
-            <button class="btn btn--secondary" type="button" data-print>Печат или PDF</button>
-            <button class="btn btn--secondary" type="button" id="dma-reset">Изчисти отговорите</button>
-            <a class="link-arrow" href="${WP.file}#podhod">Как е изграден подходът ${arrow}</a>
+            <button class="btn btn--secondary" type="button" data-print>${t("Печат или PDF", "Print or PDF")}</button>
+            <button class="btn btn--secondary" type="button" id="dma-reset">${t("Изчисти отговорите", "Clear answers")}</button>
+            <a class="link-arrow" href="${WP.file}#podhod">${t("Как е изградена рамката", "How the framework is built")} ${arrow}</a>
           </div>
         </aside>
       </div>
